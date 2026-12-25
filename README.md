@@ -1,5 +1,7 @@
 # TrustGuard AI
 
+[![TrustGuard verification](https://github.com/darshnoor30/TrustGuard-AI/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/darshnoor30/TrustGuard-AI/actions/workflows/verify.yml) [218 Python tests passed on the first hosted run](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397)
+
 **Runtime security and governance for autonomous AI agents** · Research preview · v1.0.0-beta.1
 
 An agent has permission to read a guide and request support. Its planner proposes a maintenance ticket instead. **Should the first read still happen?** TrustGuard checks the entire sequence before dispatch. In this case, neither tool runs.

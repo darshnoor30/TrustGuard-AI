@@ -44,6 +44,6 @@ The Keycloak profile requires a JWT header with a known kid and RS256 signature,
 
 - Local grants last at most ten minutes and never exceed token expiry. Upstream logout is not synchronized with open grants. Use explicit local revocation. Automatic key refresh and back-channel logout remain open.
 - Key import is manual. Changing the key set or the mapping invalidates previous grants on updated instances. Coordinate the rollout across all workers. Do not change the issuer or tenant of an existing store.
-- Before public deployment, verify human authorization-code login with PKCE, role assignments, key rotation and logout with the actual identity provider. Rebuild the production image for this revision. The earlier Docker staging result covered different source code.
+- Before public deployment, verify human authorization-code login with PKCE, role assignments, key rotation and logout with the actual identity provider. The hosted API build and the Windows Keycloak rehearsal were separate experiments.
 
 See [Keycloak server administration](https://www.keycloak.org/docs/latest/server_admin/) and [container import instructions](https://www.keycloak.org/server/containers).

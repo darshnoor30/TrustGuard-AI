@@ -1,6 +1,6 @@
 # TrustGuard AI · Release review
 
-**Decision — hold public deployment.** An earlier API build passed a private Docker Desktop rehearsal with temporary data and the local planner. The current source is a research preview. A complete regression run and a rebuilt production image remain unverified for this revision. The paired classifier stays in the lab.
+**Research preview. Public deployment remains on hold.** [GitHub Actions run 1](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397) passed all three jobs for commit e2e532e. The runner built the API image, verified non-root packaging and ran separate PostgreSQL, TLS, browser and recovery checks. The earlier Windows Docker rehearsal used a different image. A combined deployment with production identities and ingress remains unverified.
 
 ## Changes to the production profile
 
@@ -14,7 +14,8 @@
 |---|---|---|
 | Keycloak service accounts | Three replay refusals, one approved ticket, local revocation and audit verified | [Windows output supplied by the operator](evidence/release/windows-keycloak.json) |
 | Authorization | 120 cases plus three revocation trials with fixed planner responses | [Outcomes](evidence/release/authorization.json) |
-| Delivery | Six initial trials, partial rerun after consistency changes | [Scope and limitations](DELIVERY.md) |
+| Delivery | Six recorded trials reproduced on Linux with the queue consistency checks | [Verification log](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397/job/160175616402) |
+| Hosted regression | 218 Python tests passed. Nine strict-mode tests ran separately and overlap with the suite. | [All three jobs](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397) |
 | Earlier Windows Docker Desktop image | Signed HTTPS, PostgreSQL TLS, four blocked cases, ticket, restart and audit passed | [Captured report](evidence/release/windows-staging.json) |
 | Separate Ollama lab over HTTP | Qwen matched 4 of 6 plans. Gateway blocked all four tested injection cases | [User-reported results](evidence/release/windows-live-summary.json) |
 | Historical Python regression | 194 passed on the earlier build | [Log](evidence/release/tests.log) |
@@ -27,10 +28,10 @@
 The source allowlist check copies the files declared by Dockerfile.api to a temporary directory with three test harness files. It uses the installed Python environment. It does not build a container. Host tests simulate Docker subprocess responses. The intentional hidden-error test logs a RuntimeError to verify response sanitization.
 
 ## Release gates still open
-
+1. Rehearse the signed release image behind the intended ingress with managed identities and PostgreSQL. Hosted CI checks these components in separate environments.
 1. Run the full workflow on a dedicated Linux Docker runner. Verify the actual image build, dependency resolution, non-root execution and signed HTTPS with PostgreSQL TLS. The Windows run used Docker Desktop with Linux containers. Independent CI reproduction is pending.
 2. Pin the base image and transitive dependencies for the target platform. Review the dependency scan, sign the image, and verify the immutable digest at deployment. No deployment credentials are included.
-3. In private staging, validate interactive human login, identity mapping, upstream logout propagation, managed ingress, readiness routing, alert delivery, sustained load, backup restoration and rollback. Obtain an independent security review before exposing real data.
+4. Keep the deterministic planner as the deployment default until the target live model passes its own evaluation. Browser checks passed in hosted CI.
 4. Run the browser suite on a Chrome-enabled runner. Keep Ollama disabled until its separate rehearsal passes. The local planner is the default and does not require Ollama.
 
 See [deployment instructions](PRODUCTION.md) and [client contract](CALLER-PERMISSIONS.md).

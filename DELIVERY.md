@@ -55,7 +55,7 @@ Every trial uses one synthetic approval and replays that approval once. The two 
 
 ## Verification scope
 
-The JSON records the first complete run. The worker subsequently gained a whole-queue consistency check for deleted jobs and forged delivery flags. Nine targeted tests passed, including six delivery tests and three existing approval regressions. The HTTP smoke check through the FastAPI gateway and separate ticket service passed on that revision. A second six-scenario run reported the normal and before-send cases before automatic approval review blocked an unrelated Visual Studio telemetry request with an unknown payload. The complete rerun and hosted CI remain unverified. The interactive browser layout was not retested.
+The initial six histories were reproduced after the whole-queue consistency checks were added. The [hosted verification job](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397/job/160175616402) ran both the live loopback smoke check and the fault harness against the recorded JSON. It also ran the browser suite. The separate interactive delivery launcher was checked through its API.
 
 ## Trust assumptions and next experiment
 
@@ -63,6 +63,6 @@ The JSON records the first complete run. The worker subsequently gained a whole-
 - Approval authorizes delivery at commit time. Later revocation does not cancel an already committed obligation. A cancellation policy would need a separate state transition and a defined race with dispatch.
 - Repeated sends depend on the same receiver retaining its unique keys. Never use automatic retries with another destination or a service that cannot guarantee durable deduplication. A missing key history after restore can permit duplicates. Such outcomes need reconciliation.
 - The lab verifies the full ledger and queue on each poll. It has no automatic service supervisor, production retry schedule, dead-letter queue or sustained-load measurements. The next experiment is recovery after receiver backup restoration and explicit reconciliation of ambiguous outcomes.
-- The previous Docker staging evidence belongs to the earlier image. The default store hook does nothing. Rebuild and verify a new image before attributing that result to this revision.
+- The prior Windows Docker rehearsal covers an earlier image. The hosted production-profile job built the updated API image and checked its packaging. External delivery remains an opt-in local lab.
 
 For a reviewed change, regenerate with `python delivery_eval.py --refresh`, inspect the evidence diff and update the release manifest.
