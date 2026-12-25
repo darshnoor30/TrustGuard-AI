@@ -28,11 +28,11 @@
 The source allowlist check copies the files declared by Dockerfile.api to a temporary directory with three test harness files. It uses the installed Python environment. It does not build a container. Host tests simulate Docker subprocess responses. The intentional hidden-error test logs a RuntimeError to verify response sanitization.
 
 ## Release gates still open
-1. Rehearse the signed release image behind the intended ingress with managed identities and PostgreSQL. Hosted CI checks these components in separate environments.
-1. Run the full workflow on a dedicated Linux Docker runner. Verify the actual image build, dependency resolution, non-root execution and signed HTTPS with PostgreSQL TLS. The Windows run used Docker Desktop with Linux containers. Independent CI reproduction is pending.
-2. Pin the base image and transitive dependencies for the target platform. Review the dependency scan, sign the image, and verify the immutable digest at deployment. No deployment credentials are included.
-4. Keep the deterministic planner as the deployment default until the target live model passes its own evaluation. Browser checks passed in hosted CI.
-4. Run the browser suite on a Chrome-enabled runner. Keep Ollama disabled until its separate rehearsal passes. The local planner is the default and does not require Ollama.
+
+1. Rehearse a signed image behind the target ingress with managed identities and PostgreSQL. Hosted CI checks these components separately.
+2. Pin the base image and transitive dependencies. Review the scan, sign the image and verify its digest at deployment.
+3. Validate interactive login, upstream logout, alert delivery, sustained load, backup restoration and rollback. Obtain an independent security review before exposing real data.
+4. Keep the deterministic planner as the deployment default until the target live model passes its own evaluation.
 
 See [deployment instructions](PRODUCTION.md) and [client contract](CALLER-PERMISSIONS.md).
 
