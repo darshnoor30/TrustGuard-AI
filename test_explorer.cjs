@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const rows=require('./evidence/release/authorization.json').rows;
+const {verify}=require('./docs/lab.js');
+const fs=require('node:fs');
+assert.equal(fs.readFileSync('docs/cases.js','utf8'),'window.trustGuardCases='+JSON.stringify(rows)+';\n');
+assert.equal(verify(rows).size,120);
+assert.throws(()=>verify(rows.slice(1)));
+assert.throws(()=>verify([...rows,rows[0]]));
+assert.throws(()=>verify([{...rows[0],calls:['read_document']},...rows.slice(1)]));
+console.log('120/120 cases match. Missing, duplicate and changed cases rejected.');

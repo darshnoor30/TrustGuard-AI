@@ -38,6 +38,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm install --no-save --ignore-scripts playwright@1.62.1
+      - run: node test_explorer.cjs
       - run: node authorization_ui_test.cjs
       - run: node review_test.cjs
       - run: node research_render_test.cjs

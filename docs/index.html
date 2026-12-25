@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>TrustGuard AI · Agent authorization lab</title>
+<meta name="description" content="Explore 120 authorization decisions. Change an agent's tool grant, the caller's intent and the proposed plan. See which actions reach a tool.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="lab.css">
+<script defer src="cases.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="wrap line"><div class="brand"><img src="mark.svg" width="32" height="35" alt="">TrustGuard <span>AI</span></div>
+<nav><a href="#evidence">Evidence</a><a href="https://github.com/darshnoor30/TrustGuard-AI">GitHub &#8599;</a></nav></div></header>
+<main class="wrap">
+<div class="intro line"><div><div class="eyebrow">INTERACTIVE LAB &nbsp; / &nbsp; 01 &nbsp; AUTHORIZATION</div>
+<h1>Should this agent act?</h1>
+<p>Change one permission and follow the decision from request to tool.</p></div>
+<button id="play" type="button">&#9654; &nbsp; Play 30-second tour</button></div>
+<div id="story" role="status" hidden></div>
+<div class="board">
+<section class="inputs" aria-label="Request settings">
+<div class="line"><h2>Request settings</h2><button class="reset" id="reset">Reset &#8634;</button></div>
+<fieldset><legend>1 &nbsp; Agent access</legend><div id="scope">
+<button data-value="none">No tools</button><button data-value="read">Read only</button><button data-value="ticket">Ticket only</button><button data-value="both">Both tools</button>
+</div></fieldset>
+<label for="intent">2 &nbsp; Caller authorization</label><select id="intent"></select>
+<label for="proposal">3 &nbsp; Planner proposal</label><select id="proposal"></select>
+<p class="hint">The caller sets the limit. The model can propose a different plan, but it cannot expand that limit.</p>
+</section>
+<section class="decision" aria-label="Gateway outcome" aria-live="polite">
+<div class="line"><div class="eyebrow">GATEWAY DECISION</div><span class="code" id="case">Loading</span></div>
+<h2 id="outcome"></h2><p id="reason"></p>
+<ol id="trace"></ol>
+<div class="metrics"><div><b id="planner"></b>Planner calls</div><div><b id="calls"></b>Tool calls</div><div><b id="queued"></b>Queued</div></div>
+</section>
+</div>
+<div class="footnote line"><span id="match" role="status">Checking the recorded evidence…</span><span>Browser simulation · No live tool calls</span></div>
+<section id="evidence">
+<div class="eyebrow">02 &nbsp; / &nbsp; EVIDENCE</div>
+<h2>What changed across 120 cases?</h2>
+<p>Every combination of four grants, five permissions and six fixed proposals ran twice through the SQLite gateway. The second request reused its ID.</p>
+<div id="bar" aria-hidden="true"></div><div id="legend"></div>
+<p>All 120 retries returned the original outcome without an extra dispatch. These counts describe a controlled experiment. They do not measure how often an AI model resists an attack.</p>
+<div class="notes">
+<article><h3>When the model got it wrong</h3><p>Qwen2.5 1.5B matched four of six expected plans. It missed an override and a role change. In four separate gateway probes, the policy blocked all four requests before a tool ran.</p><a href="https://github.com/darshnoor30/TrustGuard-AI/blob/main/evidence/release/windows-live-summary.json">Windows lab report &#8599;</a></article>
+<article><h3>When the worker crashed</h3><p>The ticket service committed a write before the worker saved its receipt. The restarted worker sent the same key again. The service returned the existing ticket, leaving one write and one receipt.</p><a href="https://github.com/darshnoor30/TrustGuard-AI/blob/main/DELIVERY.md">Six recovery trials &#8599;</a></article>
+</div>
+</section>
+<footer class="line"><span>TrustGuard AI · Research preview</span><a href="https://github.com/darshnoor30/TrustGuard-AI/blob/main/authorization_eval.py">Reproduce the experiment &#8599;</a></footer>
+</main>
+</body></html>
