@@ -1,0 +1,39 @@
+{
+  "kind": "source bundle only",
+  "files": [
+    "requirements-api.txt",
+    "agent.py",
+    "health_probe.py",
+    "identity.py",
+    "integrity.py",
+    "operations.py",
+    "production.py",
+    "provider.py",
+    "research.py",
+    "risk.py",
+    "runs.py",
+    "runtime_lock.py",
+    "service.py",
+    "storage.py",
+    "runtime-lock.json",
+    "model.json",
+    "candidate.json",
+    "router.json",
+    "report.json"
+  ],
+  "https": {
+    "transport": "HTTPS",
+    "load": [],
+    "storage": "sqlite",
+    "temporary_identity": true,
+    "replay_refusals": 3,
+    "policy_blocks": 2,
+    "intent_mismatch_blocked": true,
+    "missing_intent_rejected": true,
+    "retry_conflict": true,
+    "tickets": 1,
+    "revocation_after_reopen": true,
+    "audit_valid": true,
+    "app_reopened": true
+  }
+}

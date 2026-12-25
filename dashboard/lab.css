@@ -1,0 +1,50 @@
+[hidden]{display:none!important}
+nav{display:flex;gap:5px;margin-bottom:22px}
+nav button{background:#dee8ef;color:#31465e}
+nav button[aria-pressed=true]{background:#10253b;color:white}
+.hero{background:#10253b;color:white;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:26px}
+.hero small,.hero strong{color:#7eedda}
+.hero strong{font-size:42px;line-height:1.2}
+.hero p{color:#e0eaf0;margin:6px 0}
+.hero h2{font-size:22px;margin:8px 0}
+#charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:17px}
+#charts article{background:white;border:1px solid #dce4eb;border-radius:15px;padding:20px}
+#charts p{margin:7px 0;font-size:13px}
+h3{margin:0;font-size:17px}
+.meterLine{display:flex;gap:8px;align-items:center;font-size:13px;margin:9px 0}
+.meterLine span{width:76px}
+.meterLine b{width:52px;text-align:right}
+meter{flex:1;min-width:0;height:21px}
+meter::-webkit-meter-bar{border:none;background:#edf2f6}
+meter::-webkit-meter-optimum-value{background:#67849e;border-radius:12px}
+.meterLine+.meterLine meter::-webkit-meter-optimum-value{background:#078576}
+details{margin-top:14px}
+summary{cursor:pointer;color:#096e64;font-weight:600}
+#terms td{overflow-wrap:anywhere}
+#terms{table-layout:fixed}
+#terms td+td{text-align:right}
+#slice{margin-top:5px}
+#explain{margin-top:8px}
+#lab td{white-space:nowrap}
+@media(max-width:760px){#charts{grid-template-columns:1fr}.hero{padding:18px}#lab .split>section{overflow:auto}}
+nav{flex-wrap:wrap;align-items:center}nav a{font-size:14px;padding:9px;color:#06685e;font-weight:600;text-decoration:underline;text-underline-offset:4px}#tickets td{white-space:nowrap}
+#ratings{max-width:760px}
+#ratings .meterLine span{width:84px}
+#ratings meter{min-width:0}
+#ratings p{font-size:13px;margin:0 0 14px;color:#435970}
+#transfer h2{margin-top:8px}
+#transfer select{max-width:100%}
+#caution{padding:14px;background:#eff5f8;border-radius:10px}
+#terms td{overflow-wrap:anywhere}
+#attStudy h2{margin-top:9px}
+#attStudy select{max-width:100%}
+#attChart{max-width:790px}
+#attChart .meterLine span{width:92px}
+#attChart p{color:#435970;font-size:13px;margin:0 0 14px}
+#attChart .meterLine:nth-of-type(2) meter::-webkit-meter-optimum-value{background:#087869}
+#intentStudy h2{margin:9px 0}
+#intentStudy select{max-width:100%}
+#intentStudy .scroll{overflow:auto}
+#intentStudy p{color:#445c71}
+#intentStudy #intentSummary{padding:14px;background:#10253b;color:#d7fff5;border-radius:10px;font-weight:600}
+#intentRows tr:last-child{background:#e9f6f2}

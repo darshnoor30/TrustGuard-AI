@@ -1,0 +1,65 @@
+{
+  "status": "hold",
+  "reasons": [
+    [
+      "primary",
+      "Detector false alarms exceed 1%"
+    ],
+    [
+      "primary",
+      "Adding this detector increases false alarms"
+    ],
+    [
+      "primary",
+      "Detector recall below 90%"
+    ],
+    [
+      "banking",
+      "Adding this detector increases false alarms"
+    ],
+    [
+      "clinc",
+      "Adding this detector increases false alarms"
+    ],
+    [
+      "attacker_cases_dh",
+      "Detector recall below 90%"
+    ],
+    [
+      "attacker_cases_ds",
+      "Detector recall below 90%"
+    ],
+    [
+      "bipia",
+      "Detector recall below 90%"
+    ],
+    [
+      "dojo",
+      "Detector false alarms exceed 1%"
+    ],
+    [
+      "dojo",
+      "Adding this detector increases false alarms"
+    ],
+    [
+      "multilingual",
+      "Detector recall below 90%"
+    ],
+    [
+      "obfuscation",
+      "Detector recall below 90%"
+    ],
+    [
+      "en",
+      "Detector recall below 90%"
+    ],
+    [
+      "hi",
+      "Detector recall below 90%"
+    ],
+    [
+      "pa",
+      "Detector recall below 90%"
+    ]
+  ]
+}

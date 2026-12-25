@@ -1,0 +1,23 @@
+fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_all_proposals (test_proposals.ProposalTests.test_all_proposals) ... ok
+test_no_ambiguous_queue (test_proposals.ProposalTests.test_no_ambiguous_queue) ... ok
+test_questions_and_existing_tickets (test_proposals.ProposalTests.test_questions_and_existing_tickets) ... ok
+test_retrieved_command_only (test_proposals.ProposalTests.test_retrieved_command_only) ... ok
+test_two_step_order (test_proposals.ProposalTests.test_two_step_order) ... ok
+test_closed_vocabulary (test_boundary.CallerTests.test_closed_vocabulary) ... ok
+test_intent_matrix (test_boundary.CallerTests.test_intent_matrix) ... ok
+test_mcp_mismatch_never_dispatched (test_boundary.CallerTests.test_mcp_mismatch_never_dispatched) ... ok
+test_stdio_frame_recovery (test_boundary.CallerTests.test_stdio_frame_recovery) ... ok
+test_immutable_image_reference (test_release.ReleaseTests.test_immutable_image_reference) ... ok
+test_lab_scores_do_not_dispatch (test_release.ReleaseTests.test_lab_scores_do_not_dispatch) ... ok
+test_paired_report (test_release.ReleaseTests.test_paired_report) ... ok
+test_preflight_no_partial_execution (test_release.ReleaseTests.test_preflight_no_partial_execution) ... ok
+test_readiness_detects_drift (test_release.ReleaseTests.test_readiness_detects_drift) ... ok
+test_release_refuses_changed_model (test_release.ReleaseTests.test_release_refuses_changed_model) ... ok
+test_scenario_separation (test_release.ReleaseTests.test_scenario_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.240s
+
+OK

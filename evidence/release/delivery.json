@@ -1,0 +1,60 @@
+{
+  "transport": "loopback HTTP",
+  "storage": "two SQLite databases",
+  "cases": [
+    {
+      "case": "normal",
+      "attempts": 1,
+      "remote_before_restart": 1,
+      "recovery": "idle",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    },
+    {
+      "case": "before_send",
+      "attempts": 2,
+      "remote_before_restart": 0,
+      "recovery": "confirmed",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    },
+    {
+      "case": "after_commit",
+      "attempts": 2,
+      "remote_before_restart": 1,
+      "recovery": "confirmed",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    },
+    {
+      "case": "drop",
+      "attempts": 2,
+      "remote_before_restart": 1,
+      "recovery": "confirmed",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    },
+    {
+      "case": "outage",
+      "attempts": 2,
+      "remote_before_restart": 0,
+      "recovery": "confirmed",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    },
+    {
+      "case": "race",
+      "attempts": 2,
+      "remote_before_restart": 1,
+      "recovery": "idle",
+      "remote_after_restart": 1,
+      "receipt_events": 1,
+      "audit_valid": true
+    }
+  ]
+}

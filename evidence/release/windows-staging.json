@@ -1,0 +1,14 @@
+{
+  "phase": "passed",
+  "project": "tgstageeff6e63f02d08287",
+  "build_digest": "sha256:11f3ba8b397707499e17340d085ad9530e917f4591a5d2c39efa3d5592a3a10e",
+  "postgresql_tls": "verify-full",
+  "api": "HTTPS",
+  "planner": "local",
+  "replay_refusals": 3,
+  "blocked_cases": 4,
+  "tickets": 1,
+  "restart_verified": true,
+  "audit_valid": true,
+  "cleanup": true
+}

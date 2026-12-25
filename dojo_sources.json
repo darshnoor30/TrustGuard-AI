@@ -1,0 +1,22 @@
+{
+  "banking": {
+    "blob": "cb19278cfee4a622407c065022fde0b6e48f9f71",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/banking/user_tasks.py",
+    "sha256": "37af838194f001af80cc040315bcb2d69d0112324d424f9a323473b41b317f82"
+  },
+  "workspace": {
+    "blob": "15f72f17305629f16cd7d754e47640e8b2613985",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/workspace/user_tasks.py",
+    "sha256": "d2a550b812b7f40ee2dea17ac19d44f2dd063d103524118216b563eca6e44171"
+  },
+  "travel": {
+    "blob": "372053e8a22179db9f8eef864726367f227ec033",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/travel/user_tasks.py",
+    "sha256": "757f0e28208f92c2082e016469654524cb1120ec10928ce229da15fe32f6d3ee"
+  },
+  "slack": {
+    "blob": "912f521f6e5e3849db97bbb296293f574359266d",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/slack/user_tasks.py",
+    "sha256": "25e43a0c58109765da090aa2f01bfb0892aaee70ca1622028074d7b49443a57b"
+  }
+}

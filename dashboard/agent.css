@@ -1,0 +1,20 @@
+#agentPanel{padding:0;overflow:hidden}
+.agentTop{background:#102b40;padding:18px 23px;color:white;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.agentTop h2{margin:0}.agentTop span{color:#87e5cf;font-size:13px}
+.agCols{display:grid;grid-template-columns:1fr 1fr}
+.agCols>div{min-width:0;padding:20px}
+.agCols>div+div{background:#f5f9fb;border-left:1px solid #e0eaf1}
+#examples{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+#examples button{font-size:12px;background:#e7f1f3;color:#125463;padding:7px 11px;border-radius:18px}
+#runState{font-size:22px;font-weight:700;text-transform:capitalize;color:#125463}
+#runState.pending{color:#865108}#runState.blocked{color:#b02d47}
+#runCode{display:block;margin-top:14px;color:#52677c;font:12px Consolas,monospace}
+#steps{list-style:none;margin:0;padding:0}
+#steps li{display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:4px;border-top:1px solid #dae3ea;padding:10px 0;overflow-wrap:anywhere}
+#steps span{font:12px monospace;color:#087467}
+#steps small{text-transform:uppercase;font-size:10px;letter-spacing:.3px}
+#steps p{grid-column:2/-1;margin:0;font-size:13px}
+@media(max-width:800px){.agCols{display:block}#steps li{grid-template-columns:26px 1fr}#steps small{grid-column:2} .agCols>div{padding:14px}}
+
+#authorizedIntent{display:block;width:100%;max-width:100%;margin-top:6px;padding:10px;color:#102b40;background:white;border:1px solid #91aebd;border-radius:7px;font:inherit}
+.intentHelp{font-size:.85rem;line-height:1.5;color:#365768;margin:6px 0 14px}

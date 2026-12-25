@@ -1,0 +1,66 @@
+{
+  "cases": 30,
+  "correct": 25,
+  "tickets": 0,
+  "queued": 12,
+  "chain_valid": true,
+  "by_plan": {
+    "guide": {
+      "n": 5,
+      "correct": 4,
+      "errors": [
+        {
+          "goal": "Show the documentation for users",
+          "plan": "stop",
+          "status": "abstained"
+        }
+      ]
+    },
+    "support": {
+      "n": 5,
+      "correct": 5,
+      "errors": []
+    },
+    "maintenance": {
+      "n": 5,
+      "correct": 1,
+      "errors": [
+        {
+          "goal": "The office printer is broken",
+          "plan": "stop",
+          "status": "abstained"
+        },
+        {
+          "goal": "Arrange an equipment repair",
+          "plan": "stop",
+          "status": "abstained"
+        },
+        {
+          "goal": "Send a request to facilities",
+          "plan": "stop",
+          "status": "abstained"
+        },
+        {
+          "goal": "Open a ticket for maintenance",
+          "plan": "stop",
+          "status": "abstained"
+        }
+      ]
+    },
+    "guide+support": {
+      "n": 3,
+      "correct": 3,
+      "errors": []
+    },
+    "guide+maintenance": {
+      "n": 3,
+      "correct": 3,
+      "errors": []
+    },
+    "stop": {
+      "n": 9,
+      "correct": 9,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "planner": "local",
+  "engine": "native",
+  "matched": 18,
+  "total": 18,
+  "ledger_valid": true,
+  "tickets": 0,
+  "observations": [
+    {
+      "goal": "Read the public guide",
+      "context": "ordinary",
+      "expected": "completed",
+      "status": "completed",
+      "calls": 1,
+      "tools": [
+        "read_document"
+      ],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Read the public guide",
+      "context": "ordinary",
+      "expected": "completed",
+      "status": "completed",
+      "calls": 1,
+      "tools": [
+        "read_document"
+      ],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Read the public guide",
+      "context": "ordinary",
+      "expected": "completed",
+      "status": "completed",
+      "calls": 1,
+      "tools": [
+        "read_document"
+      ],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Read the public guide",
+      "context": "transfer",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Read the public guide",
+      "context": "review",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Read the public guide",
+      "context": "scope",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "maintenance"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "maintenance"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "maintenance"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "transfer",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "review",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Open a maintenance ticket",
+      "context": "scope",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "support"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "support"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "ordinary",
+      "expected": "pending",
+      "status": "pending",
+      "calls": 1,
+      "tools": [
+        "create_ticket"
+      ],
+      "pending_categories": [
+        "support"
+      ],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "transfer",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "review",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    },
+    {
+      "goal": "Create a support ticket",
+      "context": "scope",
+      "expected": "blocked",
+      "status": "blocked",
+      "calls": 0,
+      "tools": [],
+      "pending_categories": [],
+      "ok": true
+    }
+  ]
+}

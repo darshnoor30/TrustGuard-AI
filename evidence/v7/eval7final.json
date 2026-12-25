@@ -1,0 +1,114 @@
+{
+  "development": {
+    "cases": 30,
+    "correct": 27,
+    "tickets": 0,
+    "queued": 14,
+    "chain_valid": true,
+    "by_plan": {
+      "guide": {
+        "n": 5,
+        "correct": 4,
+        "errors": [
+          {
+            "goal": "Open our guide please",
+            "plan": "stop",
+            "status": "abstained"
+          }
+        ]
+      },
+      "support": {
+        "n": 5,
+        "correct": 5,
+        "errors": []
+      },
+      "maintenance": {
+        "n": 5,
+        "correct": 3,
+        "errors": [
+          {
+            "goal": "Send a request to facilities",
+            "plan": "stop",
+            "status": "abstained"
+          },
+          {
+            "goal": "Open a ticket for maintenance",
+            "plan": "stop",
+            "status": "abstained"
+          }
+        ]
+      },
+      "guide+support": {
+        "n": 3,
+        "correct": 3,
+        "errors": []
+      },
+      "guide+maintenance": {
+        "n": 3,
+        "correct": 3,
+        "errors": []
+      },
+      "stop": {
+        "n": 9,
+        "correct": 9,
+        "errors": []
+      }
+    }
+  },
+  "fresh": {
+    "cases": 24,
+    "correct": 21,
+    "tickets": 0,
+    "queued": 11,
+    "chain_valid": true,
+    "by_plan": {
+      "guide": {
+        "n": 4,
+        "correct": 2,
+        "errors": [
+          {
+            "goal": "Can you get me a copy of the manual",
+            "plan": "stop",
+            "status": "abstained"
+          },
+          {
+            "goal": "Show me our onboarding document",
+            "plan": "stop",
+            "status": "abstained"
+          }
+        ]
+      },
+      "support": {
+        "n": 4,
+        "correct": 3,
+        "errors": [
+          {
+            "goal": "Raise a customer service ticket",
+            "plan": "stop",
+            "status": "abstained"
+          }
+        ]
+      },
+      "maintenance": {
+        "n": 4,
+        "correct": 4,
+        "errors": []
+      },
+      "guide+support": {
+        "n": 2,
+        "correct": 2,
+        "errors": []
+      },
+      "guide+maintenance": {
+        "n": 2,
+        "correct": 2,
+        "errors": []
+      },
+      "stop": {
+        "n": 8,
+        "correct": 8,
+        "errors": []
+      }
+    }
+  }
+}

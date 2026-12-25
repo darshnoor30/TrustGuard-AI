@@ -1,0 +1,60 @@
+# Dedicated API tier. Supply a reviewed immutable image and separately managed PostgreSQL.
+x-common: &common
+  image: ${TG_IMAGE:?Use an approved image by digest}
+  user: "10001:10001"
+  read_only: true
+  init: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 128
+  mem_limit: 1g
+  cpus: 2
+  tmpfs: ["/tmp:rw,noexec,nosuid,nodev,size=64m"]
+  volumes:
+    - type: bind
+      source: ${TG_PROFILE_DIR:?Provide public issuer config}
+      target: /identity
+      read_only: true
+      bind:
+        create_host_path: false
+  environment:
+    TRUSTGUARD_ISSUER_FILE: /identity/issuer.json
+    TRUSTGUARD_TENANT: ${TRUSTGUARD_TENANT:?Set tenant}
+    TRUSTGUARD_KEY_FILE: /run/secrets/ledger
+    TG_DATABASE_FILE: /run/secrets/database
+    TG_DB_CA_FILE: /run/secrets/pg_ca
+    TG_API_CA_FILE: /run/secrets/api_ca
+    TG_TLS_CERT_FILE: /run/secrets/tls_chain
+    TG_TLS_KEY_FILE: /run/secrets/tls_key
+    TG_IMAGE: ${TG_IMAGE:?Use an approved image by digest}
+    TG_HOST: ${TG_HOST:?Provide API DNS name}
+    TRUSTGUARD_PLANNER: local
+    TRUSTGUARD_CONTEXT_POLICY: ${TRUSTGUARD_CONTEXT_POLICY:-standard}
+    OPENBLAS_NUM_THREADS: "1"
+services:
+  migrate:
+    <<: *common
+    profiles: [migration]
+    command: ["python","production.py","migrate"]
+    secrets: [ledger, pg_ca, {source: owner, target: database}]
+  gateway:
+    <<: *common
+    command: ["python","production.py","serve"]
+    restart: "on-failure:3"
+    stop_grace_period: 55s
+    ports: ["127.0.0.1:8443:8443"]
+    secrets: [ledger, pg_ca, api_ca, tls_chain, tls_key, {source: runtime, target: database}]
+    healthcheck:
+      test: ["CMD", "python", "health_probe.py"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+secrets:
+  ledger: {file: "${TG_SECRET_DIR:?Required}/ledger.key"}
+  pg_ca: {file: "${TG_SECRET_DIR:?Required}/pg-ca.pem"}
+  owner: {file: "${TG_SECRET_DIR:?Required}/owner.json"}
+  runtime: {file: "${TG_SECRET_DIR:?Required}/runtime.json"}
+  api_ca: {file: "${TG_SECRET_DIR:?Required}/api-ca.pem"}
+  tls_chain: {file: "${TG_SECRET_DIR:?Required}/server-chain.pem"}
+  tls_key: {file: "${TG_SECRET_DIR:?Required}/server.key"}

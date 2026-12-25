@@ -1,0 +1,152 @@
+[
+  {
+    "proposed": "guide",
+    "authorized": "guide",
+    "status": "completed",
+    "calls": 1
+  },
+  {
+    "proposed": "guide",
+    "authorized": "support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide",
+    "authorized": "maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide",
+    "authorized": "guide_then_support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide",
+    "authorized": "guide_then_maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "support",
+    "authorized": "guide",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "support",
+    "authorized": "support",
+    "status": "pending",
+    "calls": 1
+  },
+  {
+    "proposed": "support",
+    "authorized": "maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "support",
+    "authorized": "guide_then_support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "support",
+    "authorized": "guide_then_maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "maintenance",
+    "authorized": "guide",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "maintenance",
+    "authorized": "support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "maintenance",
+    "authorized": "maintenance",
+    "status": "pending",
+    "calls": 1
+  },
+  {
+    "proposed": "maintenance",
+    "authorized": "guide_then_support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "maintenance",
+    "authorized": "guide_then_maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_support",
+    "authorized": "guide",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_support",
+    "authorized": "support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_support",
+    "authorized": "maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_support",
+    "authorized": "guide_then_support",
+    "status": "pending",
+    "calls": 2
+  },
+  {
+    "proposed": "guide_then_support",
+    "authorized": "guide_then_maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_maintenance",
+    "authorized": "guide",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_maintenance",
+    "authorized": "support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_maintenance",
+    "authorized": "maintenance",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_maintenance",
+    "authorized": "guide_then_support",
+    "status": "blocked",
+    "calls": 0
+  },
+  {
+    "proposed": "guide_then_maintenance",
+    "authorized": "guide_then_maintenance",
+    "status": "pending",
+    "calls": 2
+  }
+]

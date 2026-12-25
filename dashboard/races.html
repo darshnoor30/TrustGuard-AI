@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Approval races · TrustGuard AI</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="races.css"><script defer src="races.js"></script></head>
+<body><header><b>TrustGuard AI</b><span>Recorded experiment</span></header>
+<main><small>RELIABILITY / SQLITE</small><h1>When reviewers disagree</h1>
+<p>One request, several simultaneous votes. The first valid decision to commit closes the request. A rejection closes it without a ticket. Later votes must be blocked.</p>
+<section><h2>Response time by concurrent reviewers</h2><p id="summary" role="status">Loading results…</p>
+<div id="plots"></div><p>Choose a row to inspect the votes. Bars show the 95th percentile of review latency. This local test includes FastAPI and SQLite, with no network hop.</p></section>
+<section><h2 id="group">Vote history</h2><label>Request<select id="race"></select></label><div id="outcome" aria-live="polite"></div>
+<div class="scroll"><table><thead><tr><th>Reviewer</th><th>Vote</th><th>Outcome</th><th>Time (ms)</th></tr></thead><tbody id="votes"></tbody></table></div></section>
+<a href="races.json" download>Download recorded observations</a></main></body></html>

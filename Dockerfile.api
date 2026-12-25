@@ -1,0 +1,10 @@
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 OPENBLAS_NUM_THREADS=1
+WORKDIR /app
+COPY requirements-api.txt ./
+RUN pip install --no-cache-dir -r requirements-api.txt && pip check && mkdir dashboard
+COPY agent.py health_probe.py identity.py integrity.py operations.py production.py provider.py research.py risk.py runs.py runtime_lock.py service.py storage.py ./
+COPY runtime-lock.json model.json candidate.json router.json report.json ./
+USER 10001:10001
+RUN python runtime_lock.py
+CMD ["python","production.py","serve"]

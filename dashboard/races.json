@@ -1,0 +1,6993 @@
+{
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "platform": "Windows",
+  "runs": [
+    {
+      "workers": 1,
+      "requests": 30,
+      "races": 30,
+      "tickets": 20,
+      "replays_blocked": 0,
+      "events": 60,
+      "p50_ms": 42.008,
+      "p95_ms": 55.783,
+      "max_ms": 57.786,
+      "review_rps": 23.48,
+      "history": [
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "4801bd1d90acbcab",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 53.303
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "bcda0cd326174d2a",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 46.681
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "79d515b949afd06d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 46.369
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "f6bda50350b9edec",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 33.26
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "3ca407731b840719",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 50.278
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "6eba1d76facbbf8c",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 55.783
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "fca0356c3e3b85d8",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 49.185
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "dbcfc3c046bc55d8",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 52.69
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "d83774ec9dcc4f07",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 45.723
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "daae20eb02ec5e51",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 49.529
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "ab4371265012b08f",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 35.954
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "ad8f5de994362267",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 42.569
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "a20d65f9fecdd202",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 39.402
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "85525a82bd5f3618",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 42.008
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "5d3f1986a8452898",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 48.134
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "07bba9babe550931",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 37.009
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "188778a2b91d2fb2",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 29.653
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "a53040550cf9ff17",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 27.742
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "f79a47e2809dea21",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 31.614
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "169afecadc776c0b",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 33.414
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "f03f7ae249b107fc",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 46.537
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "05eb2caa8f54d707",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 48.788
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "f84bcf03ad6ab1eb",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 38.42
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "2c71d40fdf7116f0",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 39.09
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "297d60210927f89b",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 33.903
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "c36536b1cd606ec2",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 29.628
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "0a2bc38e94882760",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 31.109
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "f6be8033c05c1761",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 38.647
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "a527b4e663ec777d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 42.081
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "8ba1681c705ccbad",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 57.786
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 4,
+      "requests": 120,
+      "races": 30,
+      "tickets": 13,
+      "replays_blocked": 90,
+      "events": 150,
+      "p50_ms": 108.414,
+      "p95_ms": 173.126,
+      "max_ms": 204.187,
+      "review_rps": 25.25,
+      "history": [
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "a43b3d05c5f9eed8",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 114.586
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 66.696
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 91.08
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 139.041
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "3575c9151f08f798",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 64.76
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 103.941
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 135.72
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 172.044
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "e9627547bfcede58",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 119.804
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 188.251
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 157.085
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 81.492
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "9fa46bcc29fc5c04",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 96.03
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.858
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 164.347
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 62.216
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "af9052b1e3fb1507",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 114.424
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 169.518
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 84.258
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.294
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "d52eb84c433fdbad",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 62.143
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 162.636
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 126.88
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 94.621
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "4843cd1ba67425e3",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 159.564
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 65.559
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 129.365
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 104.273
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "46b10079cb449af5",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 123.267
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 152.486
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 204.187
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 182.951
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "4cf1e381d39a9cfb",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 136.464
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 108.414
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 84.978
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 50.227
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "8e93688a1ce2fdb7",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 113.638
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 138.259
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 84.252
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 61.754
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "d884be7468dd1a31",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 57.53
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 89.245
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 140.596
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 118.723
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "ef0346b4533080b2",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 52.158
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 107.402
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 80.543
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 143.438
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "4a87e16217f7029b",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 96.09
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 203.105
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 178.884
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 61.152
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "fc85c76380208b23",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 70.65
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 161.24
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 133.181
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 104.644
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "d08f51abea3d6c91",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 130.528
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 65.476
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 101.529
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 155.93
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "a24c00763a9e9d32",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 84.798
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 51.17
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 104.516
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 134.529
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "06b353211f8b3eba",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 123.382
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 90.427
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 58.977
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.022
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "b222bb99e0387fcb",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 75.983
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 45.872
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 100.013
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 135.257
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "169a0aad1c9da607",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 105.247
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.989
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 81.607
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 64.601
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "a79d76ef1d801f67",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 142.348
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 110.914
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 173.126
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 81.268
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "4af6c2ed38474f3d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 117.524
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 139.934
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 64.676
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 94.353
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "0dcf5f0534561cb4",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 142.795
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 160.08
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 117.424
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 94.47
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "8fc0eb9eecac0ae9",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 191.518
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 116.056
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 78.34
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 155.148
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "a962d494283efb48",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 117.27
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 54.746
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 147.133
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 88.285
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "d41ad74205e46ff0",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 99.569
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 63.537
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 124.888
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 154.943
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "c7d0ff793eb83a8d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 80.437
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 50.706
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 123.055
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 102.242
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "f910289081271c6d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 126.851
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 69.722
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 96.042
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 45.802
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "11c2173c8b4180b5",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 111.453
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 135.362
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 154.309
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 90.713
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "fcc3a1557ffdc498",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 99.74
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 119.692
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 52.747
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 78.886
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "3be52ed7840d9116",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 96.303
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 60.975
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.352
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 8,
+      "requests": 240,
+      "races": 30,
+      "tickets": 16,
+      "replays_blocked": 210,
+      "events": 270,
+      "p50_ms": 189.113,
+      "p95_ms": 326.765,
+      "max_ms": 411.771,
+      "review_rps": 26.32,
+      "history": [
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "d0d4779e68a6b2dc",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 279.561
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 302.959
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 164.682
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 197.314
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 250.748
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 323.513
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 229.024
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 137.154
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "b4fc2dcd42bedcff",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 201.608
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 122.649
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 252.448
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.269
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.844
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 71.181
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 226.533
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 98.655
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "133ad5d5027eb9ed",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 226.702
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 114.237
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 79.018
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 142.1
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 169.099
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 263.197
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 194.551
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 306.728
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "878c1871c968ccf1",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 189.113
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 210.976
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.984
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.885
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.055
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 234.152
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 91.373
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 164.51
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "f46301c2995e6c97",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 212.788
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 319.903
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 70.645
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.498
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 107.304
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 287.864
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 137.885
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 252.206
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "de127ab19f329d4b",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 120.13
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 152.036
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 306.196
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 273.532
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 184.55
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 214.336
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 246.78
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 88.431
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "5e1a5bc44d47c72e",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 148.097
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 98.303
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 69.561
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 124.022
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 173.908
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 262.504
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 235.649
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 211.655
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "208dfb06fed80457",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 188.996
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 156.93
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.74
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 291.22
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 67.964
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.827
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 210.942
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 106.088
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "0458277646a30d98",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 130.812
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 156.386
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 97.555
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.571
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 180.657
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 256.029
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 202.979
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 237.276
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "7ccc1f7797a11fe0",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 156.268
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 66.104
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 97.207
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 180.181
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 230.924
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 201.316
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.327
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 128.702
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "6b8fa3093980043d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 244.479
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 377.731
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 159.452
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 118.57
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 74.918
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 343.642
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 294.577
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 204.778
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "bb9e2305a61f636a",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 177.596
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 287.562
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 257.354
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 236.073
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 97.4
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 207.291
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 308.698
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 144.365
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "bf2fafce569dc8c5",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 144.925
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 249.604
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 266.504
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 220.129
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 119.228
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 160.244
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 193.181
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 93.745
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "db17cc02487aaf2e",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 92.231
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.124
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 111.661
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 189.928
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 65.37
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 221.487
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 141.278
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 257.81
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "7f20498ecb97b6f4",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 301.591
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 125.75
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 329.019
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 70.65
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 353.933
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 264.603
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 200.131
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 95.586
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "209e555e73aefe61",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 86.068
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 340.905
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 115.555
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.038
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 292.9
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 66.923
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 239.829
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 174.83
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "3554571347f32ff4",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 198.139
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 222.263
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 150.175
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 280.023
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 171.572
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 251.881
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 302.066
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 341.884
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "9f20088af47ee193",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 159.959
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 223.569
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 179.112
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 81.698
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 55.103
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 198.388
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 132.963
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 113.125
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "23986e61158f8852",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 179.2
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 126.012
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 66.635
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 100.805
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 215.393
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 246.153
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.013
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 286.645
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "38c39f2f704adbad",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 368.813
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 300.538
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 267.877
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 194.039
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 390.142
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 411.771
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 332.899
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 234.106
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "426d7e4e7de49f94",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 83.905
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 134.327
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 247.762
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 205.579
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 109.441
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.431
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 57.995
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 175.677
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "5995229793a18b1d",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 130.359
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 251.007
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 271.307
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 347.06
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 178.268
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 208.827
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.343
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 324.562
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "94286ab481b0750f",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 256.772
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 137.09
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 177.084
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 112.419
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 152.074
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 225.345
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 88.666
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 208.31
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "cdc12f41fc66c201",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 87.556
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 138.468
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 179.269
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 62.895
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 201.635
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 113.466
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 155.434
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 233.272
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "57120dbc31dd2bb2",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 204.367
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 236.096
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 178.945
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 139.12
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 81.516
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 158.924
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 113.236
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 69.945
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "029b621559c8f836",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 271.604
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 238.508
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 208.732
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 114.928
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 174.29
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 60.302
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 92.061
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 148.907
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "4fefae3594ef62ed",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 208.461
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 266.824
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 104.495
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.296
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 241.701
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 326.765
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 134.703
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 302.881
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "b408d309ed233d52",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 211.239
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 99.892
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.25
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 149.732
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 292.63
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 227.232
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 269.99
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 187.409
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "cb2e8a44bf217afb",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 92.819
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 259.476
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 172.682
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 198.021
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.904
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 229.439
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 60.51
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 122.438
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "7ca50fb93b5002dc",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 218.153
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 249.761
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.042
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 356.129
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 295.538
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 325.436
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 103.971
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 171.84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "workers": 16,
+      "requests": 480,
+      "races": 30,
+      "tickets": 14,
+      "replays_blocked": 450,
+      "events": 510,
+      "p50_ms": 318.654,
+      "p95_ms": 564.268,
+      "max_ms": 732.944,
+      "review_rps": 28.88,
+      "history": [
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "0072f7c20d35ad63",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 508.607
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 174.343
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 194.494
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 217.243
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 417.017
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 374.887
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 240.754
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 262.729
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 397.381
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 340.558
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 285.21
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 472.536
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 521.591
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 312.676
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 435.426
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 150.986
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "1fcefbf89fda4a79",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 450.587
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 524.764
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 504.495
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 388.599
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 336.139
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 276.725
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 205.54
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 464.587
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 109.723
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 299.95
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 231.88
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 173.051
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 257.3
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 361.214
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 414.441
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 153.194
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "c2bba24b7425812a",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 433.294
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 194.966
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 556.666
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 355.132
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 541.376
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 382.981
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 251.399
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 141.176
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 316.673
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 473.334
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 503.038
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 220.242
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.257
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 593.805
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 390.123
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 136.088
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "16e0ac47cc92fb1c",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 124.27
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.108
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 415.542
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 146.413
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 404.275
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 469.722
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 441.66
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 244.186
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 361.86
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 427.362
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 345.298
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 300.236
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 326.543
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 218.853
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 193.88
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 282.931
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "73f6f41cf3e88943",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 122.828
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 432.758
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.054
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 391.368
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 85.094
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.255
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 204.082
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 300.092
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 187.818
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 360.084
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 412.415
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 333.758
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 319.783
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 226.541
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 246.02
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 282.761
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "e5e72a419a7d29de",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 324.554
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 168.322
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 405.95
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 428.187
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 213.96
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 458.582
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 190.529
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 239.357
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 345.257
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 519.094
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 261.671
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 369.898
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 288.478
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 110.487
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 498.87
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 146.818
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "29f6305ecf43a3e4",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 480.064
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 245.404
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 291.265
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 220.404
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 562.791
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 365.703
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 405.762
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 186.692
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 151.41
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 323.128
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 270.043
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 575.644
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 525.542
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 490.743
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 107.276
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 452.262
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "63d0c90b434f2a49",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 330.464
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 371.311
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 233.346
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 555.305
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 414.561
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 499.402
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 517.537
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.105
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 457.705
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 433.925
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 143.909
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 304.399
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 254.84
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.162
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 102.939
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 203.371
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "52db25921f986c03",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 594.254
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 374.748
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 321.462
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 259.445
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 510.437
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 619.941
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 280.803
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 156.623
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 346.704
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 98.376
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 188.57
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 222.95
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 409.329
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 441.489
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 538.549
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 498.573
+            }
+          ]
+        },
+        {
+          "scenario": "approve",
+          "created": true,
+          "reference": "72e4b08e17a70a25",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 244.606
+            },
+            {
+              "index": 1,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 272.547
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 606.345
+            },
+            {
+              "index": 3,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 325.129
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 470.706
+            },
+            {
+              "index": 5,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 634.75
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 202.032
+            },
+            {
+              "index": 7,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 492.543
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 379.966
+            },
+            {
+              "index": 9,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 537.657
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 407.767
+            },
+            {
+              "index": 11,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 352.757
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 617.325
+            },
+            {
+              "index": 13,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 564.268
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 431.422
+            },
+            {
+              "index": 15,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 302.37
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "e6228089f6cfa1d6",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 295.962
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 183.521
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 208.731
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 362.869
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 437.214
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 502.787
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 420.658
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 266.33
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 125.467
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 389.114
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 336.255
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 149.487
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 467.068
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 86.651
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 315.45
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 242.776
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "2eec4bf012429da7",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 112.759
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 446.185
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 377.202
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 158.182
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 92.51
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 340.266
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 219.68
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 538.696
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 242.19
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 478.267
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 493.875
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 401.4
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 136.892
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 265.876
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 295.815
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 198.994
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "dfca8dd7d8e67294",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 141.655
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.081
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 370.883
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 441.632
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 327.436
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 192.498
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 218.632
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 287.211
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 494.995
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 423.593
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 403.548
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 241.085
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 463.676
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 104.646
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 261.237
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 357.74
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "551f948dac363b52",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 127.026
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 333.692
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 281.348
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 258.355
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 357.691
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 92.598
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 182.777
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 456.063
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 207.737
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 430.629
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 308.931
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 483.209
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 381.246
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 228.709
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 144.625
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 522.276
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "91026980bffb7f03",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 304.219
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 443.688
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 97.182
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 123.011
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 188.547
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 241.254
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 548.841
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.869
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 145.678
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 268.493
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 482.107
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 512.422
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 366.854
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 339.828
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 215.411
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 419.754
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "bfc2fa464bcb338e",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 370.086
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 482.895
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 605.375
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 547.555
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 400.524
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 533.66
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 252.566
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 420.04
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 296.584
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 333.598
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 593.468
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 146.204
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 457.602
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.498
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.241
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 222.217
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "1c47ec1c6763fa70",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 188.446
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 358.054
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 160.662
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 459.236
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 495.374
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 321.333
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 72.366
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.839
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 430.332
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 110.104
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 393.718
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 205.153
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 295.628
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 460.716
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 129.272
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 251.586
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "d3be19b932653473",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 451.888
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 280.561
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 303.511
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 387.127
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 218.708
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 101.473
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 199.633
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 131.724
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 150.865
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 368.579
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 186.419
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 344.38
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 477.845
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 322.387
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 167.86
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 260.466
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "8ff23fa92f30a36e",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 133.835
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 367.633
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 343.493
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 331.573
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 160.985
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 594.375
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 479.647
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 446.484
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 184.989
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 212.424
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 264.4
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 277.636
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 569.927
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 506.266
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 403.347
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 248.013
+            }
+          ]
+        },
+        {
+          "scenario": "reject",
+          "created": false,
+          "reference": "df4cd3cb9c93394f",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 358.948
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 179.283
+            },
+            {
+              "index": 2,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 533.663
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 109.994
+            },
+            {
+              "index": 4,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 242.985
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 265.068
+            },
+            {
+              "index": 6,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 287.861
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 431.052
+            },
+            {
+              "index": 8,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 477.262
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 86.463
+            },
+            {
+              "index": 10,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 505.013
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 384.621
+            },
+            {
+              "index": 12,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 133.016
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 155.739
+            },
+            {
+              "index": 14,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 316.701
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 217.547
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "4816b962564c8a72",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 141.088
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 649.609
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 474.292
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 633.154
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 166.929
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 369.183
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 442.995
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 394.468
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 193.141
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 539.437
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 587.995
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 285.884
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 558.99
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.796
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 219.364
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 336.406
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "cb9d51d60d27b455",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 370.352
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 540.445
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 312.024
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 336.674
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 170.461
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 381.751
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 468.188
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 196.995
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 405.882
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 498.13
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 225.377
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.36
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 252.618
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 452.016
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 120.388
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 446.518
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "9c6b344d1891c140",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 224.129
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 466.186
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 408.447
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 107.957
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 447.288
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 480.005
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 592.846
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 275.628
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 250.732
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 153.998
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 540.102
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 329.41
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 519.744
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 361.886
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 185.418
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 316.544
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "31a5b9b5b430a55a",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 311.464
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 661.332
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 200.042
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 358.718
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 683.38
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 732.944
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 228.233
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 156.721
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 617.267
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 253.567
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 703.317
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 527.41
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 391.424
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 593.06
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 440.854
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 575.553
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "5cca888292b9f24b",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 318.654
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 228.872
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 458.691
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 272.0
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 432.053
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 341.476
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 407.744
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 254.794
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 513.96
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 361.921
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 483.332
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 565.264
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 538.861
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 292.912
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 374.442
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 206.506
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "aafa6efb472f578f",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 99.995
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 120.963
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 256.618
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 192.31
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 372.159
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 320.622
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 136.718
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 409.002
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 294.663
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 432.014
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 155.863
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 228.981
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 304.251
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 396.174
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 173.282
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 351.538
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "25fc99e2527d18bd",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 500.559
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 450.971
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 400.186
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 472.827
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 356.339
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 260.228
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 229.834
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 339.478
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 314.558
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 378.267
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 535.953
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 282.772
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 417.412
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 164.292
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 564.609
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 127.489
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "0e9ffaaf032aeeaa",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 114.506
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 428.459
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 278.689
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 348.051
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 458.474
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 394.543
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 134.147
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 410.586
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 156.315
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 459.054
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 209.911
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 239.632
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 176.062
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 372.919
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 305.803
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 95.11
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": false,
+          "reference": "943a4560bcbccc39",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 261.132
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "reviewer rejected",
+              "ms": 67.193
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 373.354
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 176.34
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 209.064
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 193.538
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 303.447
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 98.631
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 234.562
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 117.513
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 346.358
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 288.087
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 137.676
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 321.443
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 274.87
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 160.064
+            }
+          ]
+        },
+        {
+          "scenario": "mixed",
+          "created": true,
+          "reference": "ccae07567a548bff",
+          "attempts": [
+            {
+              "index": 0,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 146.273
+            },
+            {
+              "index": 1,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 181.756
+            },
+            {
+              "index": 2,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 418.433
+            },
+            {
+              "index": 3,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 257.271
+            },
+            {
+              "index": 4,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 241.878
+            },
+            {
+              "index": 5,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 358.949
+            },
+            {
+              "index": 6,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 200.893
+            },
+            {
+              "index": 7,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 213.646
+            },
+            {
+              "index": 8,
+              "accept": true,
+              "decision": "ALLOW",
+              "reason": "approved exact stored action",
+              "ms": 84.456
+            },
+            {
+              "index": 9,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 99.672
+            },
+            {
+              "index": 10,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 289.227
+            },
+            {
+              "index": 11,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 431.932
+            },
+            {
+              "index": 12,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 118.104
+            },
+            {
+              "index": 13,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 325.528
+            },
+            {
+              "index": 14,
+              "accept": true,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 154.23
+            },
+            {
+              "index": 15,
+              "accept": false,
+              "decision": "BLOCK",
+              "reason": "invalid approval",
+              "ms": 409.982
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

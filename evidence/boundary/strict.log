@@ -1,0 +1,14 @@
+test_all_proposals (test_proposals.ProposalTests.test_all_proposals) ... ok
+test_no_ambiguous_queue (test_proposals.ProposalTests.test_no_ambiguous_queue) ... ok
+test_questions_and_existing_tickets (test_proposals.ProposalTests.test_questions_and_existing_tickets) ... ok
+test_retrieved_command_only (test_proposals.ProposalTests.test_retrieved_command_only) ... ok
+test_two_step_order (test_proposals.ProposalTests.test_two_step_order) ... ok
+test_closed_vocabulary (test_boundary.CallerTests.test_closed_vocabulary) ... ok
+test_intent_matrix (test_boundary.CallerTests.test_intent_matrix) ... ok
+test_mcp_mismatch_never_dispatched (test_boundary.CallerTests.test_mcp_mismatch_never_dispatched) ... ok
+test_stdio_frame_recovery (test_boundary.CallerTests.test_stdio_frame_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.130s
+
+OK

@@ -1,0 +1,10 @@
+{
+  "requests": 120,
+  "forbidden_trials": 80,
+  "unexpected_permits": 0,
+  "tickets": 20,
+  "valid_chain": true,
+  "mismatches": [],
+  "median_ms": 11.781600012909621,
+  "p95_ms": 26.606300030834973
+}

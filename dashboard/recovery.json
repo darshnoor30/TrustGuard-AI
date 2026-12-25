@@ -1,0 +1,15 @@
+{
+  "storage": "sqlite",
+  "transport": "HTTP across child processes",
+  "fault_exit": 73,
+  "partial_tickets": 0,
+  "retry_commits": 1,
+  "duplicate_retry_blocked": true,
+  "races": 10,
+  "concurrent_votes": 20,
+  "restored_tickets": 11,
+  "old_grant_rejected": true,
+  "pre_restore_token_rejected": true,
+  "invalidated_pending": 1,
+  "ledger_valid": true
+}

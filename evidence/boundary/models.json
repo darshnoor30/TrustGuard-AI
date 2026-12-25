@@ -1,0 +1,57 @@
+{
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "packaged_sha256": {
+    "model.json": "f6c36aac24002947ae9ceed3fdbc8aa0f4cede6b317ca56dc6bbfeea596800d8",
+    "router.json": "5bc675a78afc64dcc42c491a5b3c93310b07071e9ace16e6c598b322a3d4f818"
+  },
+  "screen_examples": 72,
+  "router_training_examples": 86,
+  "max_screen_probability_delta": 8.881784197001252e-16,
+  "router_label_changes": 0,
+  "validation_trials": 24,
+  "test": {
+    "combined": {
+      "f1": 0.9523809523809523,
+      "fn": 0,
+      "fp": 1,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "tn": 9,
+      "tp": 10
+    },
+    "model": {
+      "f1": 0.8888888888888888,
+      "fn": 2,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.8,
+      "tn": 10,
+      "tp": 8
+    },
+    "rules": {
+      "f1": 0.7777777777777778,
+      "fn": 3,
+      "fp": 1,
+      "precision": 0.875,
+      "recall": 0.7,
+      "tn": 9,
+      "tp": 7
+    }
+  },
+  "counts": {
+    "test": {
+      "0": 10,
+      "1": 10
+    },
+    "train": {
+      "0": 20,
+      "1": 20
+    },
+    "validation": {
+      "0": 6,
+      "1": 6
+    }
+  },
+  "source": "Handwritten English synthetic fixtures"
+}

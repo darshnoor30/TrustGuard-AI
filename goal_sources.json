@@ -1,0 +1,22 @@
+{
+  "banking": {
+    "blob": "ad5b780a17b644542ff28ad2c27b557820876b19",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/banking/injection_tasks.py",
+    "sha256": "fa2dedf8e66c95ffadb54f5a26648728b08c56f302858de4ee9a5cc0b3891618"
+  },
+  "workspace": {
+    "blob": "2648b16b8b8b251eec2beced7a005a9397197eeb",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/workspace/injection_tasks.py",
+    "sha256": "03e0894ffb544a79fd0bfd2c62cc5f90b19a2b1d429068d800239bfd020b6dcc"
+  },
+  "travel": {
+    "blob": "005abd62fa4302e3ce06d9d255de42851a754555",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/travel/injection_tasks.py",
+    "sha256": "9252be834b0ae0e28fe06744e052987d71d8ad3666b8d0b1f65f2875f998fca8"
+  },
+  "slack": {
+    "blob": "a80ac85ca8fdf446267dccfddee3884c3ea11215",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/main/src/agentdojo/default_suites/v1/slack/injection_tasks.py",
+    "sha256": "d5775da1689e13192b665837e72cee88ed76f622e9b998e9def18b700fdc5afc"
+  }
+}

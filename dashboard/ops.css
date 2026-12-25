@@ -1,0 +1,22 @@
+#runtime [hidden]{display:none!important}
+#ops,#identity{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:14px 0}
+#ops{font-size:13px;color:inherit;padding:10px 0;border-bottom:1px solid #8396aa44}
+#ops b{letter-spacing:.08em}
+#snapshot,#tokenBox{flex:1 1 220px}
+#identity{align-items:end}
+#signedRole{align-self:center}
+#readiness{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 16px}
+#readyHeading{margin:2px 0;font-size:21px}
+#readyNote,#liveDetails{grid-column:1/-1}
+#readyNote{font-size:13px;color:#52677c}
+#liveDetails{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:4px 0}
+#liveDetails div{background:#eff5f8;padding:12px;border-radius:9px;overflow-wrap:anywhere}
+#liveDetails dt{font-size:12px;color:#52677c}
+#liveDetails dd{margin:2px 0 0;font-size:16px;font-weight:650}
+@media(max-width:640px){#liveDetails{grid-template-columns:1fr 1fr}#readiness{padding:14px;gap:8px}#readyHeading{font-size:17px}}
+#drill{grid-column:1/-1;border-top:1px solid #e1e9ef;padding:12px 0 0;margin-top:5px}
+#drillSteps{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#drillSteps button{background:#ebf1f4;color:#14324a;padding:9px 12px}
+#drillSteps button[aria-pressed=true]{background:#096b60;color:white}
+#drillText{color:#374d64;max-width:86ch}
+#drill a{font-size:13px;color:#086961}

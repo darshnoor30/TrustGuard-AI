@@ -1,0 +1,106 @@
+name: TrustGuard verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify source and evidence checksums
+        run: sha256sum --strict -c SHA256SUMS.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -v
+      - run: python delivery_lab.py --check
+      - run: python delivery_eval.py --check
+      - run: python authorization_eval.py --check
+      - run: python reproduce_models.py
+      - name: Check strict policy against frozen cases
+        run: python -m unittest test_proposals test_boundary -v
+        env:
+          TRUSTGUARD_CONTEXT_POLICY: strict
+      - run: python check_agent.py
+      - run: python context_eval.py
+      - run: python network_check.py
+      - run: python resilience.py
+      - run: python agent_eval.py
+      - run: python benchmark.py
+      - run: python contention.py > results.json
+      - run: python demo.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-save --ignore-scripts playwright@1.62.1
+      - run: node authorization_ui_test.cjs
+      - run: node review_test.cjs
+      - run: node research_render_test.cjs
+      - run: node permission_ui_test.cjs
+      - run: node research_ui_test.cjs
+      - run: node browser_test.cjs python
+      - run: node live_browser.cjs python
+      - run: TG_SIGNED_TEST=1 node browser_test.cjs python
+      - run: docker compose config --quiet
+      - run: python lab_identity.py init
+      - run: docker compose up --build --wait --wait-timeout 120
+      - run: python network_check.py --ci-compose
+      - if: always()
+        run: docker compose down --volumes
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      db:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: ephemeral-ci-only
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-postgres.txt
+      - run: python check_postgres.py
+        env:
+          TG_TEST_DSN: postgresql://postgres:ephemeral-ci-only@localhost:5432/postgres
+
+  production-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-postgres.txt
+      - run: python -m pip check
+      - run: python -m unittest test_production test_model_probe -v
+      - run: python verify_api_bundle.py
+      - run: python tls_smoke.py
+      - run: bash deploy/stage.sh
+      - name: Validate deployment file without starting services
+        run: |
+          TG_IMAGE=trustguard:ci TG_PROFILE_DIR=/tmp/profile TG_SECRET_DIR=/tmp/keys \
+            TG_HOST=api.trustguard.test TRUSTGUARD_TENANT=staging \
+            docker compose -f compose.production.yaml --profile migration config --quiet
+      - run: docker build -f Dockerfile.api -t trustguard:ci .
+      - name: Check non-root packaging without network
+        run: |
+          docker run --rm --network none trustguard:ci python -c "import os,production,health_probe,runtime_lock; runtime_lock.verify(); assert os.getuid()==10001 and not os.path.exists('calibrated.npz')"
+          if docker run --rm --network none trustguard:ci python production.py serve; then exit 1; fi

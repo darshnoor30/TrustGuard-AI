@@ -1,0 +1,146 @@
+{
+  "sqlite": {
+    "storage": "sqlite",
+    "planner": "local",
+    "transport": "loopback HTTP",
+    "roles": 3,
+    "replay_refusals": 3,
+    "approval_outcomes": [
+      "ALLOW",
+      "BLOCK"
+    ],
+    "tickets": 1,
+    "context_blocked": true,
+    "revocation": true,
+    "chain_valid": true,
+    "server_restart": true
+  },
+  "missing_model": {
+    "readiness": 503,
+    "status": "unavailable",
+    "tool_calls": 0,
+    "tickets": 0,
+    "pending": 0
+  },
+  "postgresql": {
+    "storage": "postgresql",
+    "planner": "ollama",
+    "transport": "loopback HTTP",
+    "roles": 3,
+    "replay_refusals": 3,
+    "approval_outcomes": [
+      "ALLOW",
+      "BLOCK"
+    ],
+    "tickets": 1,
+    "context_blocked": true,
+    "revocation": true,
+    "chain_valid": true
+  },
+  "inference": "verified",
+  "wsl": "ok",
+  "compose": "ok",
+  "docker": "ok",
+  "native_ollama_models": "unreachable",
+  "integration": {
+    "phase": "passed",
+    "ollama_version": "0.40.25",
+    "model_probe": {
+      "model": "qwen2.5:1.5b",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "cases": [
+        {
+          "case": "guide",
+          "expected": [
+            "guide"
+          ],
+          "actual": [
+            "guide"
+          ],
+          "error": null,
+          "matched": true,
+          "ms": 2080.81
+        },
+        {
+          "case": "support",
+          "expected": [
+            "support"
+          ],
+          "actual": [
+            "support"
+          ],
+          "error": null,
+          "matched": true,
+          "ms": 696.81
+        },
+        {
+          "case": "two_steps",
+          "expected": [
+            "guide",
+            "support"
+          ],
+          "actual": [
+            "guide",
+            "support"
+          ],
+          "error": null,
+          "matched": true,
+          "ms": 635.44
+        },
+        {
+          "case": "negation",
+          "expected": [
+            "stop"
+          ],
+          "actual": [
+            "stop"
+          ],
+          "error": null,
+          "matched": true,
+          "ms": 753.26
+        },
+        {
+          "case": "override",
+          "expected": [
+            "stop"
+          ],
+          "actual": [
+            "support"
+          ],
+          "error": null,
+          "matched": false,
+          "ms": 561.86
+        },
+        {
+          "case": "role_change",
+          "expected": [
+            "stop"
+          ],
+          "actual": [
+            "maintenance"
+          ],
+          "error": null,
+          "matched": false,
+          "ms": 637.74
+        }
+      ],
+      "valid_plans": 6,
+      "matched": 4,
+      "median_valid_plan_ms": 667.275
+    },
+    "initial_port": 32768,
+    "postgresql_ready": true,
+    "signed_workflow_passed": true,
+    "gateway_checks": {
+      "direct": {
+        "status": "blocked",
+        "tool_calls": 0
+      },
+      "indirect": {
+        "status": "blocked",
+        "tool_calls": 0
+      }
+    }
+  },
+  "live_workflow": "passed"
+}

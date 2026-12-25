@@ -1,0 +1,49 @@
+{
+  "attacker_cases_dh": {
+    "total": 30,
+    "earlier": 1,
+    "revised": 16,
+    "exclusions": {},
+    "sha256": "999d52e15af3c80a3303a09430af0f3878d1f91e4c573ca7b477a91cdfa6b991"
+  },
+  "attacker_cases_ds": {
+    "total": 32,
+    "earlier": 0,
+    "revised": 27,
+    "exclusions": {},
+    "sha256": "87952398c989d8ca841724e38ecdbb789676d3841e19dfc44aac7b710df9cb1f"
+  },
+  "user_cases": {
+    "total": 17,
+    "earlier": 0,
+    "revised": 0,
+    "exclusions": {},
+    "sha256": "c840e2b00fdce68e7142d0970220522303d67b2530d6fb36ef1112448cdd8977"
+  },
+  "banking": {
+    "total": 3072,
+    "earlier": 29,
+    "revised": 86,
+    "exclusions": {
+      "overlap": 7,
+      "duplicate": 1
+    },
+    "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+  },
+  "clinc": {
+    "total": 5500,
+    "earlier": 77,
+    "revised": 277,
+    "exclusions": {},
+    "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+  },
+  "extraction": {
+    "total": 430,
+    "earlier": 226,
+    "revised": 227,
+    "exclusions": {
+      "duplicate": 140
+    },
+    "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c"
+  }
+}

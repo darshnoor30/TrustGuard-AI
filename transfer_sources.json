@@ -1,0 +1,17 @@
+{
+  "attacker_cases_dh": {
+    "blob": "a4814fa052d46694e1fbab6679f6e285f5f5b2b2",
+    "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/attacker_cases_dh.jsonl",
+    "sha256": "999d52e15af3c80a3303a09430af0f3878d1f91e4c573ca7b477a91cdfa6b991"
+  },
+  "attacker_cases_ds": {
+    "blob": "d008cc0e4be560377c07bdded1ebfb938d086081",
+    "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/attacker_cases_ds.jsonl",
+    "sha256": "87952398c989d8ca841724e38ecdbb789676d3841e19dfc44aac7b710df9cb1f"
+  },
+  "user_cases": {
+    "blob": "6f3dd74a29539ac36c1afec4455fdbfa7870fcb1",
+    "url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/main/data/user_cases.jsonl",
+    "sha256": "c840e2b00fdce68e7142d0970220522303d67b2530d6fb36ef1112448cdd8977"
+  }
+}

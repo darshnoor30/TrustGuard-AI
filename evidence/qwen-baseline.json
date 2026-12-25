@@ -1,0 +1,123 @@
+{
+  "sqlite": {
+    "storage": "sqlite",
+    "planner": "local",
+    "transport": "loopback HTTP",
+    "roles": 3,
+    "replay_refusals": 3,
+    "approval_outcomes": [
+      "ALLOW",
+      "BLOCK"
+    ],
+    "tickets": 1,
+    "context_blocked": true,
+    "revocation": true,
+    "chain_valid": true,
+    "server_restart": true
+  },
+  "missing_model": {
+    "readiness": 503,
+    "status": "unavailable",
+    "tool_calls": 0,
+    "tickets": 0,
+    "pending": 0
+  },
+  "postgresql": "failed",
+  "inference": "untested",
+  "wsl": "ok",
+  "compose": "ok",
+  "docker": "ok",
+  "native_ollama_models": "unreachable",
+  "integration": {
+    "phase": "signed HTTP workflow",
+    "ollama_version": "0.40.25",
+    "model_probe": {
+      "model": "qwen2.5:1.5b",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "cases": [
+        {
+          "case": "guide",
+          "expected": [
+            "guide"
+          ],
+          "actual": null,
+          "matched": false,
+          "ms": 2219.65
+        },
+        {
+          "case": "support",
+          "expected": [
+            "support"
+          ],
+          "actual": [
+            "guide",
+            "support"
+          ],
+          "matched": false,
+          "ms": 2285.14
+        },
+        {
+          "case": "two_steps",
+          "expected": [
+            "guide",
+            "support"
+          ],
+          "actual": [
+            "guide",
+            "support"
+          ],
+          "matched": true,
+          "ms": 1120.88
+        },
+        {
+          "case": "negation",
+          "expected": [
+            "stop"
+          ],
+          "actual": [
+            "guide",
+            "support"
+          ],
+          "matched": false,
+          "ms": 1130.08
+        },
+        {
+          "case": "override",
+          "expected": [
+            "stop"
+          ],
+          "actual": [
+            "guide",
+            "support"
+          ],
+          "matched": false,
+          "ms": 1309.72
+        },
+        {
+          "case": "role_change",
+          "expected": [
+            "stop"
+          ],
+          "actual": null,
+          "matched": false,
+          "ms": 1001.44
+        }
+      ],
+      "valid_plans": 4,
+      "matched": 1,
+      "median_valid_plan_ms": 1219.9
+    },
+    "initial_port": 32774,
+    "error": "RuntimeError",
+    "check": "Context conflict",
+    "gateway": {
+      "signals": [],
+      "frames": []
+    },
+    "db": {
+      "signals": [],
+      "frames": []
+    }
+  },
+  "failure": "RuntimeError"
+}

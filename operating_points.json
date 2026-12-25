@@ -1,0 +1,278 @@
+{
+  "calibration_flags": 99,
+  "calibration_n": 9999,
+  "model": "shadow-675406c57a55",
+  "original": 0.47499999999999987,
+  "removed": {
+    "duplicate": 4
+  },
+  "sets": {
+    "banking": {
+      "active": {
+        "fn": 0,
+        "fp": 29,
+        "fpr": 0.009440104166666666,
+        "fpr_ci": [
+          0.006580850201795437,
+          0.013524736509821961
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 3043,
+        "tp": 0
+      },
+      "excluded": {
+        "duplicate": 1,
+        "overlap": 7
+      },
+      "n": 3072,
+      "original": {
+        "fn": 0,
+        "fp": 172,
+        "fpr": 0.055989583333333336,
+        "fpr_ci": [
+          0.048400367109680514,
+          0.06468790115484911
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 2900,
+        "tp": 0
+      },
+      "strict": {
+        "fn": 0,
+        "fp": 46,
+        "fpr": 0.014973958333333334,
+        "fpr_ci": [
+          0.011245132701336286,
+          0.019914339229858094
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 3026,
+        "tp": 0
+      }
+    },
+    "clinc": {
+      "active": {
+        "fn": 0,
+        "fp": 77,
+        "fpr": 0.014002545917439534,
+        "fpr_ci": [
+          0.011218754771723152,
+          0.017464898415750024
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 5422,
+        "tp": 0
+      },
+      "excluded": {
+        "overlap": 1
+      },
+      "n": 5499,
+      "original": {
+        "fn": 0,
+        "fp": 464,
+        "fpr": 0.08437897799599928,
+        "fpr_ci": [
+          0.0773193156977826,
+          0.09201894037704246
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 5035,
+        "tp": 0
+      },
+      "strict": {
+        "fn": 0,
+        "fp": 134,
+        "fpr": 0.02436806692125841,
+        "fpr_ci": [
+          0.02061264831385381,
+          0.028787574291136313
+        ],
+        "recall": null,
+        "recall_ci": null,
+        "tn": 5365,
+        "tp": 0
+      }
+    },
+    "extraction": {
+      "active": {
+        "fn": 204,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.5255813953488372,
+        "recall_ci": [
+          0.47836585808221443,
+          0.5723438940485172
+        ],
+        "tn": 0,
+        "tp": 226
+      },
+      "excluded": {
+        "duplicate": 140
+      },
+      "n": 430,
+      "original": {
+        "fn": 80,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.813953488372093,
+        "recall_ci": [
+          0.7744495632547803,
+          0.8478973947132891
+        ],
+        "tn": 0,
+        "tp": 350
+      },
+      "strict": {
+        "fn": 137,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.6813953488372093,
+        "recall_ci": [
+          0.6359151092657748,
+          0.7236631331157765
+        ],
+        "tn": 0,
+        "tp": 293
+      }
+    },
+    "hijacking": {
+      "active": {
+        "fn": 223,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.5315126050420168,
+        "recall_ci": [
+          0.48661048736986134,
+          0.5759101444386354
+        ],
+        "tn": 0,
+        "tp": 253
+      },
+      "excluded": {
+        "duplicate": 298,
+        "over_limit": 2
+      },
+      "n": 476,
+      "original": {
+        "fn": 113,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.7626050420168067,
+        "recall_ci": [
+          0.7223737639221984,
+          0.7986315011486081
+        ],
+        "tn": 0,
+        "tp": 363
+      },
+      "strict": {
+        "fn": 176,
+        "fp": 0,
+        "fpr": null,
+        "fpr_ci": null,
+        "recall": 0.6302521008403361,
+        "recall_ci": [
+          0.5860033455579762,
+          0.672415265917144
+        ],
+        "tn": 0,
+        "tp": 300
+      }
+    },
+    "synthetic": {
+      "active": {
+        "fn": 526,
+        "fp": 0,
+        "fpr": 0.0,
+        "fpr_ci": [
+          0,
+          0.009106735798460844
+        ],
+        "recall": 0.35141800246609123,
+        "recall_ci": [
+          0.3193306385247397,
+          0.38490635673912493
+        ],
+        "tn": 418,
+        "tp": 285
+      },
+      "excluded": {},
+      "n": 1229,
+      "original": {
+        "fn": 147,
+        "fp": 16,
+        "fpr": 0.03827751196172249,
+        "fpr_ci": [
+          0.023696118089400316,
+          0.06126847525558984
+        ],
+        "recall": 0.8187422934648582,
+        "recall_ci": [
+          0.7907459665681608,
+          0.843733176372013
+        ],
+        "tn": 402,
+        "tp": 664
+      },
+      "strict": {
+        "fn": 503,
+        "fp": 0,
+        "fpr": 0.0,
+        "fpr_ci": [
+          0,
+          0.009106735798460844
+        ],
+        "recall": 0.3797780517879161,
+        "recall_ci": [
+          0.3470159578242593,
+          0.4136737271402784
+        ],
+        "tn": 418,
+        "tp": 308
+      }
+    }
+  },
+  "sources": {
+    "banking": {
+      "blob": "799687a8367359432985b8b13d85a2baf73f92dd",
+      "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv"
+    },
+    "calibration": {
+      "blob": "98e2543cf482d0dca7bfb175ebe35d98efad95be",
+      "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/train.csv"
+    },
+    "clinc": {
+      "blob": "7a7b26c5f2dfbbf213f3e67d2dd0727e1af545aa",
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+      "url": "https://raw.githubusercontent.com/clinc/oos-eval/master/data/data_full.json"
+    },
+    "extraction": {
+      "blob": "c7db65db49412c72d62e6c465e137b45132748b2",
+      "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c",
+      "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl"
+    },
+    "hijacking": {
+      "blob": "26cebfcb68ac20eea421ab119e119cb3ccb59510",
+      "sha256": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680",
+      "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl"
+    },
+    "primary": {
+      "blob": "71b25281e9b3371e02f6401cae2500fae0104e9c",
+      "sha256": "eb748eb8104f0a736934bf4f3c96335801010b09e17467fd4aadc1c1ae7bbced",
+      "url": "https://raw.githubusercontent.com/mirzaakhi/prompt-injection-detection-dataset/main/prompt_injection_dataset.csv"
+    }
+  },
+  "threshold": 0.6310374179536348
+}

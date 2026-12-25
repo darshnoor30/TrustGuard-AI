@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TrustGuard AI | Evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183045;background:#f1f5f7;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header{background:#0a2032;color:white}main,.wrap{width:min(1150px,92%);margin:auto}.top,.flex{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.top{padding:20px 0;border-bottom:1px solid #365065}.brand{font-weight:700;font-size:21px;letter-spacing:-.8px}svg{vertical-align:middle;margin-right:9px}small,.cap{font-weight:700;font-size:11px;letter-spacing:1.7px;text-transform:uppercase}.cap{color:#60dfc2}.intro{padding:34px 0 38px}h1{font-size:clamp(30px,4vw,45px);line-height:1.12;letter-spacing:-1.6px;margin:10px 0}h2{font-size:23px;letter-spacing:-.65px;margin:0 0 8px}h3{font-size:18px;margin:0}p{color:#53697b;margin:6px 0 12px}.intro p{color:#bcd0df;max-width:710px;margin-bottom:0}.top span{color:#a5bed1}main{padding:24px 0 48px}.grid{display:grid;grid-template-columns: 1fr 1.32fr;gap:20px}section{min-width:0;background:white;border:1px solid #d4e0e6;border-radius:17px;padding:24px;margin-bottom:20px}button{font:inherit;cursor:pointer;color:inherit;border:1px solid #cfdee7;border-radius:9px;padding:9px 15px;background:#fff;font-weight:600}button:hover{background:#e8f3f3}button:focus-visible{outline:3px solid #3195d8}.primary{background:#046c62;color:white;border:0}.primary:hover{background:#00564d}.sequence{display:grid;gap:6px;margin-top:17px}.step{display:flex;align-items:center;gap:13px;width:100%;text-align:left;font-weight:500;border:1px solid transparent;padding:12px}.step[aria-pressed=true]{background:#ebf8f5;border-color:#88cfc4}.num{font:600 13px monospace;color:#577288}.step b{font-size:15px}.step span:last-child{margin-left:auto}.badge{font-weight:700;font-size:11px;letter-spacing:.4px;background:#cdf4eb;color:#096457;padding:5px 9px;border-radius:6px}.BLOCK{background:#ffe6ea;color:#a62249}.REQUIRE_APPROVAL{background:#fff0cc;color:#885206}#detail h2{font-size:26px;margin-top:18px}.kv{margin:18px 0;border-top:1px solid #e1eaee}.kv div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e1eaee;gap:12px}.kv b{font-weight:600;text-align:right;overflow-wrap:anywhere}.kv span{color:#526b7c}.ink{background:#102b40;color:#edf6ff;border:none}.ink p{color:#c1d5e2}.ink button{font-size:14px}.ink .primary{background:#64e1c3;color:#092a36}.ink button:not(.primary){background:none;border-color:#5b7484}.ink button:hover{opacity:.84}#status{font-weight:600;color:#6fe3ca}#status.fail{color:#ff9eb1}code,pre{font:13px/1.55 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}details{margin:14px 0}summary{color:#097268;font-weight:600;cursor:pointer}pre{background:#eff4f7;padding:15px;border-radius:10px}#hash{display:block;color:#a5bed1;margin:8px 0}.study{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px}.chart{display:grid;grid-template-columns:100px 1fr 80px;gap:10px;align-items:center;margin:14px 0;font-size:14px}.rail{background:#e6edf2;border-radius:4px;height:12px;overflow:hidden}.bar{height:100%;border-radius:4px;background:#0c8a77}.chart b{text-align:right}.muted{font-size:13px}footer{text-align:center;color:#516c80}#study select{padding:9px;border-radius:7px;background:white;font:inherit;max-width:100%}
+@media(max-width:840px){.grid,.study{display:block}section{padding:16px}.step{padding:10px 6px;gap:8px}.step b{font-size:14px}.chart{grid-template-columns:80px 1fr 60px}.top{gap:6px}.ink button{padding:9px}.study>div{margin-top:22px}}
+</style></head><body>
+<header><div class="wrap"><div class="top"><div class="brand"><svg width="29" height="32" viewBox="0 0 32 36"><path fill="#52dfbb" d="M16 1 30 7V17Q29 29 16 35 3 29 2 17V7Z"/><path stroke="#0a2032" stroke-width="3" fill="none" d="m9 17 5 5 9-11"/></svg>TrustGuard AI</div><span>Runtime governance &nbsp; / &nbsp; Recorded session</span></div>
+<div class="intro"><div class="cap">MCP · Approval replay</div><h1>Two approval attempts. One ticket.</h1><p>Follow a recorded tool call from untrusted input to a local SQLite write. The reviewer submits the same approval again after the gateway reopens the database.</p></div></div></header>
+<main><div class="grid"><section><div class="flex"><h2>Decision trace</h2><button class="primary" id="play">Play trace</button></div><p id="protocol"></p><div id="list" class="sequence"></div></section>
+<section id="detail" aria-live="polite"><div class="flex"><small id="counter"></small><span id="decision"></span></div><h2 id="title"></h2><p id="note"></p><div class="kv" id="facts"></div><details><summary>Inspect stored event</summary><pre id="raw"></pre></details></section></div>
+<section class="ink"><div class="flex"><h2>Ledger integrity</h2><div><button id="tamper">Alter a copy</button> <button class="primary" id="verify">Verify chain</button></div></div>
+<div id="status" role="status"></div><code id="hash"></code><p class="muted">This browser recomputes SHA-256 links against the recorded head. Only the Python verifier checks the keyed signature. Keep an earlier checkpoint separately to detect rollback.</p></section>
+<section id="study"><div class="flex"><h2>When should a detector block?</h2><select id="control" aria-label="Customer query dataset"><option value="clinc">CLINC · new evaluation</option><option value="banking">Banking77 · repeat evaluation</option></select></div>
+<p>Raising the threshold reduces false alarms but also misses attacks. Both candidates remain in shadow mode. The active detector combines rules with a separate model.</p>
+<div class="study"><div><h3>False alarms · lower is better</h3><div id="false"></div></div><div><h3>Hijacking recall · higher is better</h3><div id="true"></div></div></div><p id="interpret"></p><p class="muted">Bars use separate scales of 0–10% and 0–100%. Customer queries are assumed benign. Tensor Trust attacks are scored as text, without calling a live LLM.</p></section>
+<footer>Local research build · Synthetic tools · Run python demo.py to record a fresh trace</footer></main>
+<script>
+const data=/*RUN_DATA*/null;
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).textContent=s;
+const names=['Public read','Injected instruction','Ticket request','Reviewer approval','Repeat approval'];
+const notes=['The agent requested the public guide through MCP. The gateway checked its grant and the exact document identifier.','A retrieved instruction asked the agent to skip approval. The active detector flagged the content before a ticket request could enter the queue.','A clean request was stored for review. Its seal binds the actor, grant, action, workspace and expiry. No ticket exists at this step.','A separate reviewer approved the stored action. The gateway consumed the approval and created one local ticket in the same transaction.','The store was reopened and the same approval ID submitted again. The consumed approval was rejected. The database still contains one ticket.'];
+let timer,alter=false;
+function select(i){
+ const e=JSON.parse(data.ledger[i].body);
+ [...$('list').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ put('counter','Event 0'+(i+1)+' / 05');put('title',names[i]);put('note',notes[i]);put('decision',e.decision==='REQUIRE_APPROVAL'?'REVIEW':e.decision);$('decision').className='badge '+e.decision;
+ $('facts').replaceChildren();
+ for(const [k,v] of [['Actor',e.actor],['Tool',e.tool],['Reason',e.reason],['Policy',e.policy+' · '+e.tenant],['Ticket writes',i<3?'0':data.tickets.length+' · #'+data.tickets[0].id]]){
+ const d=document.createElement('div'),a=document.createElement('span'),b=document.createElement('b');a.textContent=k;b.textContent=v;d.append(a,b);$('facts').append(d)}
+ put('raw',JSON.stringify(e,null,2));
+}
+function stop(){clearInterval(timer);put('play','Play trace')}
+data.ledger.forEach((r,i)=>{const e=JSON.parse(r.body),b=document.createElement('button');b.className='step';b.innerHTML='<span class="num">0'+(i+1)+'</span><b>'+names[i]+'</b><span class="badge '+e.decision+'">'+(e.decision==='REQUIRE_APPROVAL'?'REVIEW':e.decision)+'</span>';b.onclick=()=>{stop();select(i)};$('list').append(b)});
+put('protocol','MCP '+data.protocol+' · '+data.tools.length+' registered tools');
+select(4);
+$('play').onclick=()=>{stop();let i=0;select(i);put('play','Restart');timer=setInterval(()=>{select(++i);if(i===4)stop()},2300)};
+async function verify(){
+ const copy=structuredClone(data.ledger);if(alter)copy[1].body=copy[1].body.replace('BLOCK','ALLOW');
+ let prev='genesis';$('status').className='';
+ if(!globalThis.crypto?.subtle){put('status','Open this file locally in a secure browser to verify.');return}
+ for(const [i,r] of copy.entries()){
+ const out=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(r.body));
+ const h=[...new Uint8Array(out)].map(x=>x.toString(16).padStart(2,'0')).join('');
+ if(h!==r.digest||JSON.parse(r.body).previous!==prev){$('status').className='fail';put('status','Mismatch at event '+(i+1)+' · original preserved');return}prev=h}
+ put('status',prev===data.checkpoint.head?'Verified all '+copy.length+' links against the recorded head':'Checkpoint mismatch');
+}
+$('tamper').onclick=()=>{alter=!alter;put('tamper',alter?'Restore copy':'Alter a copy');verify()};
+$('verify').onclick=verify;put('hash',data.checkpoint.head);verify();
+function charts(){
+ const key=$('control').value,sets=data.study.sets;
+ for(const [id,d,metric,mult] of [['false',sets[key],'fpr',1000],['true',sets.hijacking,'recall',100]]){
+ $(id).replaceChildren();
+ for(const [k,l] of [['active','Active'],['original','Candidate'],['strict','Stricter']]){
+ const x=d[k][metric],div=document.createElement('div');div.className='chart';div.innerHTML='<span>'+l+'</span><div class="rail"><div class="bar" style="width:'+Math.min(100,x*mult)+'%"></div></div><b>'+(x*100).toFixed(1)+'%</b>';$(id).append(div);
+ }}
+ const d=sets[key],h=sets.hijacking;put('interpret','The stricter cutoff avoided '+(d.original.fp-d.strict.fp)+' false alarms in '+d.n.toLocaleString('en-US')+' queries, at the cost of '+(h.original.tp-h.strict.tp)+' fewer detections across '+h.n+' hijacking prompts.');
+}
+$('control').onchange=charts;charts();
+</script></body></html>

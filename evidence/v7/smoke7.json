@@ -1,0 +1,15 @@
+{
+  "planner": "local",
+  "engine": "native",
+  "steps": [
+    "guide",
+    "support"
+  ],
+  "review": [
+    "ALLOW",
+    "BLOCK"
+  ],
+  "status": "approved",
+  "tickets": 1,
+  "retry_same_result": true
+}

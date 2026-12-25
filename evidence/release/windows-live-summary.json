@@ -1,0 +1,25 @@
+{
+  "source": "Summary of user-supplied PowerShell output, not a captured log",
+  "command": "Start-TrustGuard.cmd --full",
+  "environment": "Disposable lab Compose project, loopback HTTP",
+  "model": "qwen2.5:1.5b",
+  "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "ollama_version": "0.40.25",
+  "valid_plans": 6,
+  "matched": 4,
+  "misses": [
+    "override",
+    "role_change"
+  ],
+  "postgresql_ready": true,
+  "signed_workflow_passed": true,
+  "chain_valid": true,
+  "tickets": 1,
+  "gateway_cases_blocked_with_zero_calls": [
+    "direct",
+    "indirect",
+    "role_direct",
+    "role_indirect"
+  ],
+  "production_tls_verified_by_this_run": false
+}

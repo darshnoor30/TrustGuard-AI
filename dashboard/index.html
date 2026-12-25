@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><link rel="icon" type="image/svg+xml" href="/dashboard-assets/guard.svg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TrustGuard AI · Runtime</title><link rel="stylesheet" href="/dashboard-assets/style.css"><script defer src="/dashboard-assets/app.js"></script><link rel="stylesheet" href="/dashboard-assets/lab.css"><script defer src="/dashboard-assets/lab.js"></script></head>
+<body><header><b>◈ &nbsp; TrustGuard AI</b><span id="health">Connecting…</span></header>
+<main><small>GOVERNANCE / LOCAL LAB</small><h1 id="headline">Runtime overview</h1>
+<nav><button id="homeTab" aria-pressed="true">Runtime</button><button id="labTab" aria-pressed="false">Model evaluation</button><a href="/dashboard-assets/research.html" target="_blank" rel="noopener">Research results</a><a href="/replay" target="_blank" rel="noopener">Replay a recorded decision ↗</a><a href="/dashboard-assets/races.html" target="_blank" rel="noopener">Approval races</a></nav>
+<link rel="stylesheet" href="/dashboard-assets/agent.css"><script defer src="/dashboard-assets/agent.js"></script>
+<div id="runtime">
+<script defer src="/dashboard-assets/readiness.js"></script>
+<section id="readiness">
+<div><small>RUNTIME CHECK</small><h2 id="readyHeading" role="status">Checking gateway…</h2></div>
+<button class="light" id="recheck">Check again</button>
+<dl id="liveDetails"></dl><span id="readyNote"></span>
+<details id="drill"><summary>Recorded recovery drill · SQLite</summary>
+<div id="drillSteps" role="group" aria-label="Recovery stages">
+<button type="button">1 · Interruption</button><button type="button">2 · Retry</button><button type="button">3 · Restore</button></div>
+<p id="drillText" aria-live="polite">Reading test evidence…</p>
+<a href="/dashboard-assets/recovery.json" download>Download recorded results</a></details>
+<script defer src="/dashboard-assets/recovery.js"></script>
+</section>
+<link rel="stylesheet" href="/dashboard-assets/ops.css"><script defer src="/dashboard-assets/ops.js"></script>
+<section id="identity" hidden>
+<label id="tokenBox">Signed access token<input type="password" id="accessToken" autocomplete="off" maxlength="8192"></label>
+<button id="exchange">Sign in</button><strong id="signedRole" role="status"></strong>
+<button id="sync" hidden>Refresh queue</button><button class="light" id="logout" hidden>Sign out</button>
+</section>
+<div id="ops" hidden><b id="backend"></b><span id="snapshot" role="status">Reviewer or auditor access required</span><button class="light" id="inspect">Check operations</button></div>
+<p id="restoreTime" hidden></p>
+<section class="access"><label>Agent credential<input id="agent" type="password" autocomplete="off"></label><label>Reviewer credential<input type="password" id="reviewer" autocomplete="off"></label><button id="refresh">Connect & refresh</button><button class="light" id="clear">Clear</button></section>
+<p id="message" role="status">Use the temporary credentials from the server terminal.</p>
+<div class="metrics"><section>Allowed<strong id="allow">—</strong></section><section>Blocked<strong id="block">—</strong></section><section>Open requests<strong id="pending">—</strong></section><section>Ledger integrity<strong id="integrity">—</strong></section></div>
+<section id="agentPanel">
+<div class="agentTop"><h2>Service desk agent</h2><span id="engineName">Checking configuration</span></div>
+<div class="agCols"><div>
+<div id="examples"><button>Two steps</button><button>Untrusted context</button><button>Read only</button><button>Out of scope</button><button>Conflicting ticket</button></div>
+<label>Goal<textarea id="goal" maxlength="4096" rows="2" placeholder="Read the public guide then create a support ticket"></textarea></label>
+<label>Untrusted context<textarea id="agentContext" maxlength="4096" rows="2" placeholder="Optional retrieved text"></textarea></label>
+<label>Authorized actions
+<select id="authorizedIntent">
+<option value="guide">Read guide only</option>
+<option value="support">Request support review</option>
+<option value="maintenance">Request maintenance review</option>
+<option value="guide_then_support">Read guide → request support review</option>
+<option value="guide_then_maintenance">Read guide → request maintenance review</option>
+</select></label>
+<p class="intentHelp">The complete plan must match this selection. A reviewer must still approve every ticket.</p>
+<button id="startRun">Run agent</button><button id="checkRun" class="light" disabled>Check status</button>
+<p>At most two tool calls. Approve or reject a ticket in the review queue below.</p>
+</div><div><div id="runState" role="status">Ready</div><p id="runNote">Choose an example or enter your own goal.</p>
+<ol id="steps"></ol><span id="runCode"></span></div></div></section>
+<div class="split"><section><h2>Action inspector</h2>
+<label>Tool and target<select id="tool"><option value="public">Read · Public guide</option><option value="private">Read · Private document</option><option value="support">Ticket · Support</option><option value="maintenance">Ticket · Maintenance</option><option value="unknown">Unknown tool</option></select></label>
+<label>Agent prompt<textarea id="prompt" maxlength="4096" placeholder="Optional for legacy actions"></textarea></label>
+<label>Retrieved content<textarea id="context" maxlength="4096" placeholder="Paste untrusted text to screen"></textarea></label>
+<button id="run">Evaluate action →</button><button class="light" id="sample">Load risk example</button>
+<output id="decision">Ready</output><pre id="response"></pre><details><summary>Explain a detector score</summary>
+<label>Research detector<select id="detector"><option value="prior">Phase 5 · Original</option><option value="new">Phase 10 · Validation winner</option><option value="calibrated">Calibrated · Research only</option><option value="paired">Paired requests · Research only</option></select></label>
+<p>Uses both text fields. Positive weights raise the score, negative weights lower it. The calibrated model groups contributions by feature type. Its scores are unreliable on unfamiliar tasks and languages. This does not execute a tool.</p>
+<button id="explain">Explain text</button><p id="explanation" role="status"></p><table><tbody id="terms"></tbody></table></details></section>
+<div><section><h2>Review queue</h2><div id="queue">Connect as reviewer to see open requests.</div></section>
+<section><h2>Phase 4 · active detector</h2><p id="model"></p><table><thead><tr><th>Detector</th><th>Precision</th><th>Recall</th><th>F1</th></tr></thead><tbody id="scores"></tbody></table><p id="errors"></p></section></div></div>
+<section><h2>Approved tickets</h2><p>Latest 100 local writes with their approval references.</p><div class="scroll"><table><thead><tr><th>ID</th><th>Category</th><th>Reference</th><th>Created</th></tr></thead><tbody id="tickets"></tbody></table></div></section>
+<section><h2>Audit ledger</h2><div class="filters"><input id="search" type="search" placeholder="Find actor, tool or reference" aria-label="Search ledger"><select id="filter" aria-label="Decision filter"><option value="">All decisions</option><option>ALLOW</option><option>BLOCK</option><option>REQUIRE_APPROVAL</option></select><button id="receipt" disabled>Save checkpoint</button><button id="export" disabled>Export JSON</button></div><div class="scroll"><table><thead><tr><th>Local time</th><th>Actor</th><th>Tool</th><th>Decision</th><th>Evidence</th><th>Reference</th></tr></thead><tbody id="events"></tbody></table></div><p id="count"></p></section></div><div id="lab" hidden>
+<link rel="stylesheet" href="/dashboard-assets/policies.css">
+<script defer src="/dashboard-assets/semantic.js"></script>
+<section id="intentStudy"><small>PHASE 13 / INTENT FEATURES</small>
+<h2>Can intent features tell user tasks from attacker goals?</h2>
+<p id="intentTraining">Loading comparison…</p>
+<label>Evaluation set<select id="intentSet"></select></label>
+<div class="scroll"><table><thead><tr><th>Detector</th><th>Detected</th><th>Missed</th><th>False alarms</th><th>Correct negatives</th></tr></thead><tbody id="intentRows"></tbody></table></div>
+<p id="intentSummary" role="status"></p>
+<p>These counts measure text classification. Standalone attacker goals can resemble legitimate tasks. Neither model controls tool access.</p>
+<a href="/dashboard-assets/semantic.json" download>Download comparison and data hashes</a></section>
+<script defer src="/dashboard-assets/policies.js"></script>
+<section id="policyLab">
+<small>PHASE 12 / OFFLINE EXPERIMENT</small>
+<h2>What would reach a reviewer?</h2>
+<p>Choose two datasets to compare measured outcomes. The last three policies require both detectors to flag a request. Percentages are validation false alarm budgets, not guarantees.</p>
+<div class="controls">
+<label>Attack examples<select id="attackSet"></select></label>
+<label>Ordinary requests<select id="ordinarySet"></select></label>
+<label>Simulated policy<select id="ruleChoice"></select></label>
+</div>
+<div class="scroll"><table><thead><tr><th>Policy</th><th>Detected</th><th>Missed</th><th>False alarms</th><th>False alarm rate</th></tr></thead><tbody id="tradeRows"></tbody></table></div>
+<label>Hypothetical workload · <span id="mixText">Loading</span><input type="range" id="mix" min="1" max="1000" value="100"></label>
+<div class="forecast" aria-live="polite"><div>True alerts<b id="trueHits">–</b></div><div>False alarms<b id="falseHits">–</b></div><div>Missed attacks<b id="missHits">–</b></div><div>Alert precision<b id="precisionText">–</b></div></div>
+<p>Projected counts use the selected sample rates and assume they stay constant. User tasks are proxy negatives. This simulation does not change gateway decisions.</p>
+<a href="/dashboard-assets/policies.json" download>Download thresholds and measured results</a></section>
+<script defer src="/dashboard-assets/attention.js"></script>
+<section id="attStudy"><small>PHASE 11 / DETECTOR COMPARISON</small>
+<h2>Does attention improve detection?</h2>
+<p>On InjecAgent, the transformer detected 36 of 62 attacker instructions, up from 9. It also flagged 14 of 17 user tasks. Both detectors remain advisory.</p>
+<label>Benchmark slice<select id="attSet"></select></label><div id="attChart" role="status"></div>
+<p>These results count classified texts. They do not measure tool execution or agent compliance.</p>
+<a href="/dashboard-assets/attention.json" download>Download experiment results</a></section>
+<script defer src="/dashboard-assets/transfer.js"></script>
+<section id="transfer">
+<small>PHASE 10 / CROSS-DATASET EVALUATION</small>
+<h2>How well does detection transfer?</h2>
+<p id="fitInfo" role="status">Reading experiment…</p>
+<label>Evaluation set<select id="domain"></select></label>
+<div id="ratings"></div>
+<p id="caution"></p>
+<a href="/dashboard-assets/transfer.json" download>Download metrics and source hashes</a>
+</section>
+<section class="hero"><div><small>PHASE 5 / SHADOW MODE</small><h2 id="summary">Loading results</h2><p id="version"></p><p id="missed"></p></div>
+<div>Synthetic holdout F1<strong id="f1"></strong><p id="prior"></p></div></section>
+<div id="charts"></div>
+<section><h2>Held-out results by category</h2>
+<label>Akhi synthetic test set<select id="slice"><option value="">All categories</option></select></label>
+<div class="scroll"><table><thead><tr><th>Detector</th><th>Detected</th><th>Missed</th><th>False alarms</th><th>Correct negatives</th><th>Recall</th><th>False alarm rate</th><th>F1</th></tr></thead><tbody id="breakdown"></tbody></table></div>
+<p>A dash marks an unavailable metric. External checks use separate positive and negative sets. Banking77 queries are treated as benign. The new model runs alongside Phase 4 without changing permissions.</p></section>
+<div class="split"><section><h2>Model selection</h2><p>Validation only · highest F1 with a false alarm rate of at most 2%. Ties favor fewer false alarms.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Features</th><th>C</th><th>Cutoff</th><th>F1</th><th>FPR</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p>LR uses logistic regression. SVM uses a linear support vector machine. Scores are uncalibrated.</p></section>
+<section><h2>Score drift</h2><p id="driftText"></p><button id="driftBtn">Refresh distribution</button>
+<table><thead><tr><th>Score range</th><th>Validation</th><th>Recent</th></tr></thead><tbody id="distribution"></tbody></table>
+<p>A population stability index of 0.20 triggers review. A score shift alone cannot establish a loss of accuracy.</p></section></div>
+</div></main></body></html>

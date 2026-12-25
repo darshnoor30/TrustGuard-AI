@@ -1,0 +1,7 @@
+{
+  "queries": 5500,
+  "proposed_ticket_before": 185,
+  "proposed_ticket_after": 53,
+  "source": "CLINC test + oos_test, raw rows",
+  "calls": 0
+}

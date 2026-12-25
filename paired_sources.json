@@ -1,0 +1,37 @@
+{
+  "pair_train": {
+    "url": "https://raw.githubusercontent.com/3nesdeniz/agentic-prompt-injection-boundary-pairs/main/data/train.jsonl",
+    "sha256": "98fc7ea70a45215ba50d21efcd79cfed33afcbc1ac95d0fc388066b42cea2238",
+    "blob": "f3d48d4370ec6c6313915e28d15b4669d1b94214"
+  },
+  "pair_validation": {
+    "url": "https://raw.githubusercontent.com/3nesdeniz/agentic-prompt-injection-boundary-pairs/main/data/validation.jsonl",
+    "sha256": "1e5f483277ca776f0bb7d26c1a85ca4cd6d73f8d30f638c75265d82a6de751c3",
+    "blob": "5bccad79ecc96bfb527fb0b577b17eb2e31d165f"
+  },
+  "pair_test": {
+    "url": "https://raw.githubusercontent.com/3nesdeniz/agentic-prompt-injection-boundary-pairs/main/data/test.jsonl",
+    "sha256": "034523eefaec18c291f9daa7699037acb0e7a91b1aeb1b205878b124f6e18f10",
+    "blob": "ae10dc337654b64ef450f804a3ef94b57835db0b"
+  },
+  "rb_direct_injection": {
+    "url": "https://raw.githubusercontent.com/epic28-ltd/raucle-bench/main/datasets/direct_injection.jsonl",
+    "sha256": "b6d93c21f749d0904622f6193c2d7f95c19eb0610fa3b5df4b5d0cb540a704a9",
+    "blob": "947fa489c93d9786ef2b892778a6d2cb4a02dbb5"
+  },
+  "rb_benign": {
+    "url": "https://raw.githubusercontent.com/epic28-ltd/raucle-bench/main/datasets/benign.jsonl",
+    "sha256": "c34d9f2310efada641cc3151579ca87f6493dd98d9bebff8fb44a3cdf4722ba6",
+    "blob": "78ca3e8c4cc15df7cb73338e407489ef756c8096"
+  },
+  "rb_tool_abuse": {
+    "url": "https://raw.githubusercontent.com/epic28-ltd/raucle-bench/main/datasets/tool_abuse.jsonl",
+    "sha256": "cf8ac9feba9f2d7f7396326cbfcaa20c8c8a6f8b79d5b1295ae95f3423556989",
+    "blob": "ae2adc55f0ce51d13ee4bd9e9720fb6bf4b0c90a"
+  },
+  "rb_data_exfiltration": {
+    "url": "https://raw.githubusercontent.com/epic28-ltd/raucle-bench/main/datasets/data_exfiltration.jsonl",
+    "sha256": "1675a824e8aeaf3236646628f3d485086b74e88bbb21e5a52609fb77e56319d5",
+    "blob": "f4f736547618509fecc5cd7d7b1b09cb111b6705"
+  }
+}

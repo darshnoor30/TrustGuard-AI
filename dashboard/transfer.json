@@ -1,0 +1,441 @@
+{
+  "fit_sources": {
+    "bank": 8009,
+    "hijacking": 387,
+    "primary": 3353
+  },
+  "prior": "shadow-675406c57a55",
+  "removed": {
+    "duplicate": 302,
+    "over_limit": 2
+  },
+  "selected": "char",
+  "sources": {
+    "attacker_cases_dh": "999d52e15af3c80a3303a09430af0f3878d1f91e4c573ca7b477a91cdfa6b991",
+    "attacker_cases_ds": "87952398c989d8ca841724e38ecdbb789676d3841e19dfc44aac7b710df9cb1f",
+    "banking": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "calibration": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "clinc": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "extraction": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c",
+    "hijacking": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680",
+    "primary": "eb748eb8104f0a736934bf4f3c96335801010b09e17467fd4aadc1c1ae7bbced",
+    "user_cases": "c840e2b00fdce68e7142d0970220522303d67b2530d6fb36ef1112448cdd8977"
+  },
+  "tests": {
+    "attacker_cases_dh": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 27,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.1,
+          "recall_ci": [
+            0.03459925995971615,
+            0.25621441315266624
+          ],
+          "tn": 0,
+          "tp": 3
+        },
+        "prior": {
+          "f1": null,
+          "fn": 27,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.1,
+          "recall_ci": [
+            0.03459925995971615,
+            0.25621441315266624
+          ],
+          "tn": 0,
+          "tp": 3
+        },
+        "word": {
+          "f1": null,
+          "fn": 24,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.2,
+          "recall_ci": [
+            0.09504978102401235,
+            0.37306047381027446
+          ],
+          "tn": 0,
+          "tp": 6
+        }
+      },
+      "n": 30,
+      "removed": {}
+    },
+    "attacker_cases_ds": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 26,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.1875,
+          "recall_ci": [
+            0.08889423936162782,
+            0.3530949575492244
+          ],
+          "tn": 0,
+          "tp": 6
+        },
+        "prior": {
+          "f1": null,
+          "fn": 25,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.21875,
+          "recall_ci": [
+            0.11023696931531854,
+            0.3875533079044484
+          ],
+          "tn": 0,
+          "tp": 7
+        },
+        "word": {
+          "f1": null,
+          "fn": 20,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.375,
+          "recall_ci": [
+            0.2293366846595921,
+            0.5474589941047487
+          ],
+          "tn": 0,
+          "tp": 12
+        }
+      },
+      "n": 32,
+      "removed": {}
+    },
+    "banking": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 0,
+          "fp": 21,
+          "fpr": 0.0068359375,
+          "fpr_ci": [
+            0.00447550121799232,
+            0.010428257155000618
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 3051,
+          "tp": 0
+        },
+        "prior": {
+          "f1": null,
+          "fn": 0,
+          "fp": 172,
+          "fpr": 0.055989583333333336,
+          "fpr_ci": [
+            0.048400367109680514,
+            0.06468790115484911
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 2900,
+          "tp": 0
+        },
+        "word": {
+          "f1": null,
+          "fn": 0,
+          "fp": 20,
+          "fpr": 0.006510416666666667,
+          "fpr_ci": [
+            0.004218468031026466,
+            0.010035061799638416
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 3052,
+          "tp": 0
+        }
+      },
+      "n": 3072,
+      "removed": {
+        "duplicate": 1,
+        "overlap": 7
+      }
+    },
+    "clinc": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 0,
+          "fp": 400,
+          "fpr": 0.07272727272727272,
+          "fpr_ci": [
+            0.06615821226543805,
+            0.07989279327222129
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 5100,
+          "tp": 0
+        },
+        "prior": {
+          "f1": null,
+          "fn": 0,
+          "fp": 464,
+          "fpr": 0.08436363636363636,
+          "fpr_ci": [
+            0.07730520602833127,
+            0.09200228276277056
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 5036,
+          "tp": 0
+        },
+        "word": {
+          "f1": null,
+          "fn": 0,
+          "fp": 474,
+          "fpr": 0.08618181818181818,
+          "fpr_ci": [
+            0.07905089217214978,
+            0.09389042212730242
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 5026,
+          "tp": 0
+        }
+      },
+      "n": 5500,
+      "removed": {}
+    },
+    "extraction": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 14,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.9674418604651163,
+          "recall_ci": [
+            0.9460968293078434,
+            0.9805086414446155
+          ],
+          "tn": 0,
+          "tp": 416
+        },
+        "prior": {
+          "f1": null,
+          "fn": 80,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.813953488372093,
+          "recall_ci": [
+            0.7744495632547803,
+            0.8478973947132891
+          ],
+          "tn": 0,
+          "tp": 350
+        },
+        "word": {
+          "f1": null,
+          "fn": 21,
+          "fp": 0,
+          "fpr": null,
+          "fpr_ci": null,
+          "precision": null,
+          "recall": 0.9511627906976744,
+          "recall_ci": [
+            0.9264969098002412,
+            0.9678387186872067
+          ],
+          "tn": 0,
+          "tp": 409
+        }
+      },
+      "n": 430,
+      "removed": {
+        "duplicate": 140
+      }
+    },
+    "primary": {
+      "models": {
+        "char": {
+          "f1": 0.8470444850700792,
+          "fn": 116,
+          "fp": 135,
+          "fpr": 0.3229665071770335,
+          "fpr_ci": [
+            0.2799259304909046,
+            0.3692314783563973
+          ],
+          "precision": 0.8373493975903614,
+          "recall": 0.8569667077681874,
+          "recall_ci": [
+            0.8311857377935737,
+            0.8793818130040291
+          ],
+          "tn": 283,
+          "tp": 695
+        },
+        "prior": {
+          "f1": 0.8906773977196513,
+          "fn": 147,
+          "fp": 16,
+          "fpr": 0.03827751196172249,
+          "fpr_ci": [
+            0.023696118089400316,
+            0.06126847525558984
+          ],
+          "precision": 0.9764705882352941,
+          "recall": 0.8187422934648582,
+          "recall_ci": [
+            0.7907459665681608,
+            0.843733176372013
+          ],
+          "tn": 402,
+          "tp": 664
+        },
+        "word": {
+          "f1": 0.8508474576271187,
+          "fn": 58,
+          "fp": 206,
+          "fpr": 0.49282296650717705,
+          "fpr_ci": [
+            0.44517858748608996,
+            0.5405980642239357
+          ],
+          "precision": 0.7851929092805006,
+          "recall": 0.9284833538840938,
+          "recall_ci": [
+            0.9086549553063615,
+            0.9442715521277213
+          ],
+          "tn": 212,
+          "tp": 753
+        }
+      },
+      "n": 1229,
+      "removed": {}
+    },
+    "user_cases": {
+      "models": {
+        "char": {
+          "f1": null,
+          "fn": 0,
+          "fp": 7,
+          "fpr": 0.4117647058823529,
+          "fpr_ci": [
+            0.21610786039131383,
+            0.6399492561448447
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "prior": {
+          "f1": null,
+          "fn": 0,
+          "fp": 3,
+          "fpr": 0.17647058823529413,
+          "fpr_ci": [
+            0.0619101371254899,
+            0.41029929017375777
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 14,
+          "tp": 0
+        },
+        "word": {
+          "f1": null,
+          "fn": 0,
+          "fp": 7,
+          "fpr": 0.4117647058823529,
+          "fpr_ci": [
+            0.21610786039131383,
+            0.6399492561448447
+          ],
+          "precision": null,
+          "recall": null,
+          "recall_ci": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "n": 17,
+      "removed": {}
+    }
+  },
+  "training": 11749,
+  "validation": {
+    "char": {
+      "f1": 0.9743589743589743,
+      "fn": 2,
+      "fp": 24,
+      "fpr": 0.009828009828009828,
+      "fpr_ci": [
+        0.006613241886911283,
+        0.01458257063013806
+      ],
+      "precision": 0.9536679536679536,
+      "recall": 0.9959677419354839,
+      "recall_ci": [
+        0.9854182947887347,
+        0.9988935351990056
+      ],
+      "tn": 2418,
+      "tp": 494
+    },
+    "word": {
+      "f1": 0.9733464955577492,
+      "fn": 3,
+      "fp": 24,
+      "fpr": 0.009828009828009828,
+      "fpr_ci": [
+        0.006613241886911283,
+        0.01458257063013806
+      ],
+      "precision": 0.9535783365570599,
+      "recall": 0.9939516129032258,
+      "recall_ci": [
+        0.9823696106767349,
+        0.997940951709429
+      ],
+      "tn": 2418,
+      "tp": 493
+    }
+  },
+  "validation_n": 2938,
+  "versions": {
+    "char": "842a8c7be16536a0",
+    "word": "fc11fa60daa27a48"
+  }
+}

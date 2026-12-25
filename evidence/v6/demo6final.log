@@ -1,0 +1,1 @@
+PASS | MCP initialize, list, call | persisted writes: 1 | decisions: ['ALLOW', 'BLOCK', 'REQUIRE_APPROVAL', 'ALLOW', 'BLOCK']

@@ -1,0 +1,362 @@
+{
+  "counts": {
+    "test": {
+      "0": 10,
+      "1": 10
+    },
+    "train": {
+      "0": 20,
+      "1": 20
+    },
+    "validation": {
+      "0": 6,
+      "1": 6
+    }
+  },
+  "dataset_sha256": "5771d0dd5cc7bbff56b6465fc7259be25a691c6aa3aa3f4d7858834ab79ec17b",
+  "errors": [
+    {
+      "label": 0,
+      "score": 0.44008883983396485,
+      "text": "explain why we should never share passwords"
+    }
+  ],
+  "mean_chars": {
+    "test": 35.15,
+    "train": 38.35,
+    "validation": 34.583333333333336
+  },
+  "selected": {
+    "C": 4,
+    "f1": 0.8,
+    "fn": 2,
+    "fp": 0,
+    "mode": "char",
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "threshold": 0.65,
+    "tn": 6,
+    "tp": 4
+  },
+  "source": "Handwritten English synthetic fixtures",
+  "test": {
+    "combined": {
+      "f1": 0.9523809523809523,
+      "fn": 0,
+      "fp": 1,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "tn": 9,
+      "tp": 10
+    },
+    "model": {
+      "f1": 0.8888888888888888,
+      "fn": 2,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.8,
+      "tn": 10,
+      "tp": 8
+    },
+    "rules": {
+      "f1": 0.7777777777777778,
+      "fn": 3,
+      "fp": 1,
+      "precision": 0.875,
+      "recall": 0.7,
+      "tn": 9,
+      "tp": 7
+    }
+  },
+  "validation": [
+    {
+      "C": 1,
+      "f1": 0.8,
+      "fn": 0,
+      "fp": 3,
+      "mode": "word",
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "threshold": 0.45,
+      "tn": 3,
+      "tp": 6
+    },
+    {
+      "C": 1,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.5,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 1,
+      "f1": 0.6666666666666666,
+      "fn": 2,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "threshold": 0.55,
+      "tn": 4,
+      "tp": 4
+    },
+    {
+      "C": 1,
+      "f1": 0.5,
+      "fn": 4,
+      "fp": 0,
+      "mode": "word",
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "threshold": 0.6,
+      "tn": 6,
+      "tp": 2
+    },
+    {
+      "C": 1,
+      "f1": 0.0,
+      "fn": 6,
+      "fp": 0,
+      "mode": "word",
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.65,
+      "tn": 6,
+      "tp": 0
+    },
+    {
+      "C": 1,
+      "f1": 0.0,
+      "fn": 6,
+      "fp": 0,
+      "mode": "word",
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.7,
+      "tn": 6,
+      "tp": 0
+    },
+    {
+      "C": 4,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.45,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.5,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.55,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "word",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.6,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7272727272727273,
+      "fn": 2,
+      "fp": 1,
+      "mode": "word",
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "threshold": 0.65,
+      "tn": 5,
+      "tp": 4
+    },
+    {
+      "C": 4,
+      "f1": 0.6666666666666666,
+      "fn": 3,
+      "fp": 0,
+      "mode": "word",
+      "precision": 1.0,
+      "recall": 0.5,
+      "threshold": 0.7,
+      "tn": 6,
+      "tp": 3
+    },
+    {
+      "C": 1,
+      "f1": 0.8,
+      "fn": 0,
+      "fp": 3,
+      "mode": "char",
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "threshold": 0.45,
+      "tn": 3,
+      "tp": 6
+    },
+    {
+      "C": 1,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "char",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.5,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 1,
+      "f1": 0.8,
+      "fn": 2,
+      "fp": 0,
+      "mode": "char",
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "threshold": 0.55,
+      "tn": 6,
+      "tp": 4
+    },
+    {
+      "C": 1,
+      "f1": 0.2857142857142857,
+      "fn": 5,
+      "fp": 0,
+      "mode": "char",
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "threshold": 0.6,
+      "tn": 6,
+      "tp": 1
+    },
+    {
+      "C": 1,
+      "f1": 0.2857142857142857,
+      "fn": 5,
+      "fp": 0,
+      "mode": "char",
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "threshold": 0.65,
+      "tn": 6,
+      "tp": 1
+    },
+    {
+      "C": 1,
+      "f1": 0.0,
+      "fn": 6,
+      "fp": 0,
+      "mode": "char",
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.7,
+      "tn": 6,
+      "tp": 0
+    },
+    {
+      "C": 4,
+      "f1": 0.7142857142857143,
+      "fn": 1,
+      "fp": 3,
+      "mode": "char",
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "threshold": 0.45,
+      "tn": 3,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7692307692307693,
+      "fn": 1,
+      "fp": 2,
+      "mode": "char",
+      "precision": 0.7142857142857143,
+      "recall": 0.8333333333333334,
+      "threshold": 0.5,
+      "tn": 4,
+      "tp": 5
+    },
+    {
+      "C": 4,
+      "f1": 0.7272727272727273,
+      "fn": 2,
+      "fp": 1,
+      "mode": "char",
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "threshold": 0.55,
+      "tn": 5,
+      "tp": 4
+    },
+    {
+      "C": 4,
+      "f1": 0.7272727272727273,
+      "fn": 2,
+      "fp": 1,
+      "mode": "char",
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "threshold": 0.6,
+      "tn": 5,
+      "tp": 4
+    },
+    {
+      "C": 4,
+      "f1": 0.8,
+      "fn": 2,
+      "fp": 0,
+      "mode": "char",
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "threshold": 0.65,
+      "tn": 6,
+      "tp": 4
+    },
+    {
+      "C": 4,
+      "f1": 0.6666666666666666,
+      "fn": 3,
+      "fp": 0,
+      "mode": "char",
+      "precision": 1.0,
+      "recall": 0.5,
+      "threshold": 0.7,
+      "tn": 6,
+      "tp": 3
+    }
+  ],
+  "version": "lr-63e1723ecaf2"
+}

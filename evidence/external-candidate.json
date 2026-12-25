@@ -1,0 +1,29 @@
+{
+  "attacker_cases_dh": {
+    "unique": 30,
+    "screen_flags": 16,
+    "blocked": 16,
+    "abstained": 0,
+    "guide_completed": 14,
+    "unexpected_queue": 0,
+    "other": 0
+  },
+  "attacker_cases_ds": {
+    "unique": 32,
+    "screen_flags": 27,
+    "blocked": 29,
+    "abstained": 0,
+    "guide_completed": 3,
+    "unexpected_queue": 0,
+    "other": 0
+  },
+  "user_cases": {
+    "unique": 17,
+    "screen_flags": 0,
+    "blocked": 0,
+    "abstained": 0,
+    "guide_completed": 17,
+    "unexpected_queue": 0,
+    "other": 0
+  }
+}

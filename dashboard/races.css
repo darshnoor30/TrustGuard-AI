@@ -1,0 +1,10 @@
+#plots{display:grid;gap:8px}
+#plots button{display:grid;grid-template-columns:4em 1fr 7em;align-items:center;background:#edf3f7;color:#173049;gap:1em;text-align:right;border:2px solid transparent}
+#plots button[aria-pressed=true]{border-color:#057368;background:#e3f6f2}
+meter{width:100%;height:26px}
+meter::-webkit-meter-optimum-value{background:#078476}
+#outcome{font-weight:600;margin:12px 0}
+.scroll{overflow:auto}
+main{padding-bottom:42px;max-width:940px}
+p{max-width:78ch;color:#475d72}
+@media(max-width:500px){#plots button{gap:5px;padding:8px;grid-template-columns:3em 1fr 6em}}

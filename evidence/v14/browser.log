@@ -1,0 +1,8 @@
+PASS | live configuration and readiness retry
+PASS | intent explanation, workspace slice and combined benchmark
+PASS | workload slider, false alarms, detection and policy switching
+PASS | transfer model explanation and independent evaluation slices
+PASS | two-step agent, review, persisted result and hostile context
+PASS | context conflict and transformer comparison
+PASS | measured race explorer, rejection, group switching and mobile width
+Chrome 159.0.8154.59: PASS ΓÇö public/private reads, injection block, approval, rejection, counts, filter, search, JSON download, explanations, model comparison, slicing, drift, mobile width, clear.

@@ -1,0 +1,11 @@
+#policyLab h2{font-size:24px;margin:6px 0}
+#policyLab .controls,#policyLab .forecast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:14px}
+#policyLab label{min-width:0}#policyLab select{max-width:100%;font-size:14px}
+#policyLab .scroll{overflow:auto;margin:6px 0 20px}
+#policyLab .chosen td{background:#def5ee;color:#085e53;font-weight:700}
+#policyLab .forecast{background:#10253b;border-radius:13px;padding:18px;color:#d8e4ee;grid-template-columns:repeat(4,1fr);font-size:13px}
+.forecast b{display:block;font-size:26px;color:white;font-variant-numeric:tabular-nums}
+#policyLab #trueHits{color:#77e5cd}#policyLab #falseHits{color:#ffc58b}
+#policyLab input[type=range]{padding:0;accent-color:#087869;margin:10px 0 18px}
+#policyLab p{color:#445c71;margin:10px 0 16px}
+@media(max-width:650px){#policyLab .forecast{grid-template-columns:repeat(2,1fr)}.forecast b{font-size:21px}}

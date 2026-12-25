@@ -1,0 +1,23 @@
+{
+  "storage": "sqlite",
+  "planner": "local",
+  "transport": "loopback HTTP",
+  "roles": 3,
+  "replay_refusals": 3,
+  "approval_outcomes": [
+    "ALLOW",
+    "BLOCK"
+  ],
+  "tickets": 1,
+  "context_blocked": true,
+  "revocation": true,
+  "chain_valid": true,
+  "server_restart": true,
+  "absent_model": {
+    "readiness": 503,
+    "status": "unavailable",
+    "tool_calls": 0,
+    "tickets": 0,
+    "pending": 0
+  }
+}

@@ -1,0 +1,39 @@
+test_assets (test_dashboard.DashboardTests.test_assets) ... ok
+test_dashboard_api_sequence (test_dashboard.DashboardTests.test_dashboard_api_sequence) ... ok
+test_corrupt_json (test_phase4.SecurityTests.test_corrupt_json) ... ok
+test_evaluation (test_phase4.SecurityTests.test_evaluation) ... ok
+test_indirect (test_phase4.SecurityTests.test_indirect) ... ok
+test_invisible (test_phase4.SecurityTests.test_invisible) ... ok
+test_legacy_migration (test_phase4.SecurityTests.test_legacy_migration) ... ok
+test_mcp (test_phase4.SecurityTests.test_mcp) ... ok
+test_mcp_subprocess_gateway (test_phase4.SecurityTests.test_mcp_subprocess_gateway) ... ok
+test_pending_access (test_phase4.SecurityTests.test_pending_access) ... ok
+test_rejection (test_phase4.SecurityTests.test_rejection) ... ok
+test_reproduce (test_phase4.SecurityTests.test_reproduce) ... ok
+test_schema (test_phase4.SecurityTests.test_schema) ... ok
+test_scope_loss_does_not_grant_access (test_phase4.SecurityTests.test_scope_loss_does_not_grant_access) ... ok
+test_scoped_grant (test_phase4.SecurityTests.test_scoped_grant) ... ok
+test_stdio (test_phase4.SecurityTests.test_stdio) ... ok
+test_concurrent_replay (test_service.PersistentTests.test_concurrent_replay) ... ok
+test_default_deny (test_service.PersistentTests.test_default_deny) ... ok
+test_expiry (test_service.PersistentTests.test_expiry) ... ok
+test_http (test_service.PersistentTests.test_http) ... ok
+test_restart (test_service.PersistentTests.test_restart) ... ok
+test_revocation (test_service.PersistentTests.test_revocation) ... ok
+test_self_approval (test_service.PersistentTests.test_self_approval) ... ok
+test_tamper (test_service.PersistentTests.test_tamper) ... ok
+test_agent_cannot_approve (test_trustguard.Tests.test_agent_cannot_approve) ... ok
+test_approval (test_trustguard.Tests.test_approval) ... ok
+test_auth (test_trustguard.Tests.test_auth) ... ok
+test_expired_agent (test_trustguard.Tests.test_expired_agent) ... ok
+test_expiry (test_trustguard.Tests.test_expiry) ... ok
+test_extra (test_trustguard.Tests.test_extra) ... ok
+test_private (test_trustguard.Tests.test_private) ... ok
+test_read (test_trustguard.Tests.test_read) ... ok
+test_self_approval (test_trustguard.Tests.test_self_approval) ... ok
+test_unknown (test_trustguard.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 11.009s
+
+OK

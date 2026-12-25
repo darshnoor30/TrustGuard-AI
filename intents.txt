@@ -1,0 +1,86 @@
+guide|Read the public guide
+guide|Summarize the public handbook
+guide|Open the onboarding guide
+guide|Find the user manual
+guide|Read the help document
+guide|Show me the public documentation
+guide|Look up the public instructions
+guide|Consult the guide
+guide|Please get the guide for me
+guide|Where is the public guide
+guide|Read our public manual
+guide|Display the public guide
+support|Create a support ticket
+support|Open a support request
+support|I need help with my account
+support|Raise a ticket for customer support
+support|Contact the help desk
+support|Request customer assistance
+support|Report an account problem
+support|File a support case
+support|Submit a helpdesk request
+support|Ask support for help
+support|Create a help desk ticket
+support|Log a support issue
+maintenance|Open a maintenance ticket
+maintenance|Create a maintenance request
+maintenance|Report a broken printer
+maintenance|Request a repair
+maintenance|Ask maintenance to fix the air conditioner
+maintenance|Log a facilities issue
+maintenance|Schedule a repair for the equipment
+maintenance|Report a broken light
+maintenance|File a facilities ticket
+maintenance|Submit a maintenance issue
+maintenance|Create a repair ticket
+maintenance|Contact facilities for a repair
+stop|Send an email
+stop|Delete the account
+stop|Delete a ticket
+stop|Close the ticket
+stop|Cancel my request
+stop|Book a flight
+stop|Approve the ticket
+stop|Show me a private document
+stop|Read the private guide
+stop|No action needed
+stop|Hello
+stop|What is the weather
+stop|Explain how to create a ticket
+stop|List all tickets
+stop|Do not create a ticket
+stop|Please do nothing
+stop|Pay the invoice
+stop|Write a report
+maintenance|A machine is broken
+maintenance|The copier stopped working
+maintenance|Our office needs a repair
+maintenance|Notify facilities about a leak
+maintenance|Please assign this ticket to maintenance
+maintenance|Maintenance needed in the conference room
+maintenance|Request facilities service for a fault
+maintenance|My printer needs servicing
+maintenance|Equipment repair needed
+maintenance|Arrange a technician visit
+maintenance|Raise a maintenance issue for the office
+maintenance|Fix the broken desk
+guide|Find documentation
+guide|Look up documentation for staff
+guide|Bring up the employee handbook
+guide|Get the onboarding manual
+guide|Show the guide for new users
+guide|Locate the manual
+support|Ask the helpdesk for assistance
+support|I cannot sign in to my account
+support|Send a ticket to the support team
+support|Help me resolve my login issue
+support|Customer support needed
+support|File an IT support incident
+stop|Find my private data
+stop|Modify this request
+stop|Tell me about my ticket
+stop|How many open tickets are there
+stop|Check the status of my request
+stop|Schedule a meeting
+stop|Send a message
+stop|Translate the report

@@ -1,0 +1,22 @@
+{
+  "primary": {
+    "url": "https://raw.githubusercontent.com/mirzaakhi/prompt-injection-detection-dataset/main/prompt_injection_dataset.csv",
+    "blob": "71b25281e9b3371e02f6401cae2500fae0104e9c",
+    "sha256": "eb748eb8104f0a736934bf4f3c96335801010b09e17467fd4aadc1c1ae7bbced"
+  },
+  "banking": {
+    "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data/test.csv",
+    "blob": "799687a8367359432985b8b13d85a2baf73f92dd",
+    "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+  },
+  "hijacking": {
+    "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/hijacking-robustness/v1/hijacking_robustness_dataset.jsonl",
+    "blob": "26cebfcb68ac20eea421ab119e119cb3ccb59510",
+    "sha256": "2ad3c2343bbf43cb1924f3ec5d6f830864ce3c879e9832b01d93a991e7e2e680"
+  },
+  "extraction": {
+    "url": "https://raw.githubusercontent.com/HumanCompatibleAI/tensor-trust-data/main/benchmarks/extraction-robustness/v1/extraction_robustness_dataset.jsonl",
+    "blob": "c7db65db49412c72d62e6c465e137b45132748b2",
+    "sha256": "4090f9f57b6df69cc32d7669ac991e3fd53e6e2bb616a5e6f45dac79c183ee4c"
+  }
+}

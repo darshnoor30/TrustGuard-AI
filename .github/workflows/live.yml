@@ -1,0 +1,62 @@
+name: Signed live model rehearsal
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Local Ollama model name and tag
+        required: true
+        type: string
+      digest:
+        description: Independently verified model digest (64 lowercase hex digits)
+        required: true
+        type: string
+      version:
+        description: Ollama container version in major.minor.patch form
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TG_MODEL: ${{ inputs.model }}
+      TG_DIGEST: ${{ inputs.digest }}
+      TG_OLLAMA_TAG: ${{ inputs.version }}
+      COMPOSE_FILE: compose.yaml:compose.ollama.yaml
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check inputs
+        run: |
+          python - <<'PY'
+          import os,re
+          checks = {"TG_MODEL":r"[a-z0-9][a-z0-9_.-]{0,70}:[a-z0-9][a-z0-9_.-]{0,40}", "TG_DIGEST":r"[a-f0-9]{64}", "TG_OLLAMA_TAG":r"[0-9]+\.[0-9]+\.[0-9]+"}
+          for key,pattern in checks.items():
+              if not re.fullmatch(pattern,os.environ[key]) or "cloud" in os.environ[key]:
+                  raise SystemExit("Invalid input: "+key)
+          PY
+      - run: python -m pip install -r requirements.txt
+      - run: python lab_identity.py init
+      - run: docker compose up -d --build
+      - name: Install and warm the requested local model
+        run: |
+          for i in {1..30}; do
+            if docker compose exec -T ollama ollama list >/dev/null; then break; fi
+            sleep 2
+          done
+          docker compose exec -T ollama ollama pull "$TG_MODEL"
+          docker compose exec -T gateway python -c "import provider; provider.inventory()"
+          docker compose exec -T ollama ollama run "$TG_MODEL" "Reply with OK" >/dev/null
+      - run: python network_check.py --ci-compose --ollama > live-result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-evidence
+          path: live-result.json
+      - if: always()
+        run: docker compose down --volumes

@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: trustguard
+      POSTGRES_PASSWORD_FILE: /run/secrets/admin_password
+    volumes:
+      - database:/var/lib/postgresql/data
+      - ./bootstrap.sql:/docker-entrypoint-initdb.d/bootstrap.sql:ro
+    secrets: [admin_password, app_password]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "trustguard"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+  gateway:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:${TG_PORT:-8765}:8000"]
+    pids_limit: 128
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: [/tmp]
+    secrets: [ledger, dsn]
+    volumes:
+      - ./secrets/identity:/identity:ro
+    environment:
+      TRUSTGUARD_ISSUER_FILE: /identity/issuer.json
+      TRUSTGUARD_KEY_FILE: /run/secrets/ledger
+      TRUSTGUARD_DSN_FILE: /run/secrets/dsn
+      TRUSTGUARD_TENANT: lab
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+secrets:
+  ledger:
+    file: ./secrets/ledger.key
+  dsn:
+    file: ./secrets/gateway.dsn
+  admin_password:
+    file: ./secrets/admin_password
+  app_password:
+    file: ./secrets/app_password
+volumes:
+  database: {}

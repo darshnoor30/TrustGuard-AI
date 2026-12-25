@@ -1,0 +1,8 @@
+{
+  "source": "User-provided Windows PowerShell output",
+  "command": "Verify-Keycloak.cmd",
+  "output": "Keycloak service accounts passed, 3 replay refusals, 1 approved ticket, revocation and audit verified",
+  "scope": "Disposable Keycloak service accounts over HTTPS, FastAPI TestClient, temporary SQLite store",
+  "human_login_tested": false,
+  "production_deployment_tested": false
+}

@@ -1,0 +1,12 @@
+Python 3.12.16
+Linux local verification, no Docker daemon or PostgreSQL server
+cryptography==50.0.0
+fastapi==0.141.1
+httpx==0.28.1
+numpy==2.3.5
+pydantic==2.13.4
+PyJWT==2.13.0
+scikit-learn==1.8.0
+scipy==1.17.0
+starlette==1.6.0
+uvicorn==0.52.1
