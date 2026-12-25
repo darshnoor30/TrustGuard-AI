@@ -1,18 +1,22 @@
-# TrustGuard AI
+<h1><img src="docs/mark.svg" width="32" alt=""> TrustGuard AI</h1>
 
 [![TrustGuard verification](https://github.com/darshnoor30/TrustGuard-AI/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/darshnoor30/TrustGuard-AI/actions/workflows/verify.yml) [218 Python tests passed on the first hosted run](https://github.com/darshnoor30/TrustGuard-AI/actions/runs/51810946397)
 
 **Runtime security and governance for autonomous AI agents** · Research preview · v1.0.0-beta.1
 
+**[Try the interactive lab](https://darshnoor30.github.io/TrustGuard-AI/)** · Play the 30-second tour or explore 120 recorded cases in your browser. No installation or account required.
+
 An agent has permission to read a guide and request support. Its planner proposes a maintenance ticket instead. **Should the first read still happen?** TrustGuard checks the entire sequence before dispatch. In this case, neither tool runs.
 
-[Download the demo and source](https://github.com/darshnoor30/TrustGuard-AI/archive/refs/heads/main.zip) · [Run the checks](#reproduce-the-checks) · [Architecture](#how-a-decision-works) · [Release evidence](RELEASE-REVIEW.md)
+[Download the offline demo and source](https://github.com/darshnoor30/TrustGuard-AI/archive/refs/heads/main.zip) · [Run the checks](#reproduce-the-checks) · [Architecture](#how-a-decision-works) · [Release evidence](RELEASE-REVIEW.md)
 
 ![Of 120 recorded authorization cases, 104 were blocked, 8 abstained, 6 went to review and 2 completed a read.](evidence/release/decisions.svg)
 
 ## Try the demo
 
-Extract the ZIP and open **dashboard/authorization.html** in your browser. This offline explorer uses recorded results and needs no installation. Keep the two-step support case selected and switch from **Read only** to **Both tools**. Watch where the gateway stops the request. Then change the proposal to **Guide + maintenance** and see why a grant for both tools still cannot authorize a different ticket category.
+[Open the lab](https://darshnoor30.github.io/TrustGuard-AI/) and select **Both tools**. The ticket waits for independent review. Change **Planner proposal** to **Read guide + request maintenance**. The gateway blocks the plan before either tool runs. The lab uses recorded SQLite results and sends no requests to a live gateway.
+
+For offline use, extract the ZIP and open **dashboard/authorization.html** in your browser.
 
 [90-second walkthrough and research roadmap](HIRING_REVIEW.md) | [Raw results](evidence/release/authorization.json) | [Experiment code](authorization_eval.py) | [ML dashboard](dashboard/research.html)
 
